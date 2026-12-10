@@ -1,0 +1,18 @@
+{
+  "certificate": 0.3368717320921701,
+  "guard": 0.34,
+  "extent": [
+    -0.4451351091124707,
+    0.4451372466828616
+  ],
+  "measurements": 93833,
+  "old_measurements": 47110,
+  "orders": [
+    58,
+    37,
+    3
+  ],
+  "known_edge_cases": 11,
+  "oracle": "8 parameters fixed at injection; independent log-density quadrature; no truth in window construction",
+  "seed": 610781
+}

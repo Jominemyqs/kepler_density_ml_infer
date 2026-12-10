@@ -176,12 +176,12 @@ def quant(draws):
     ).tolist()
 
 
-def main():
-    OUT.mkdir(exist_ok=True)
+def main(simulator=None, output=OUT, published_file=META / "K00929.01_samples.txt"):
+    output.mkdir(exist_ok=True)
     torch.manual_seed(SEED)
     np.random.seed(SEED)
     rng = np.random.default_rng(SEED)
-    s = Simulator()
+    s = Simulator() if simulator is None else simulator
     times = {}
     t = perf_counter()
     splits = [
@@ -190,7 +190,7 @@ def main():
     ]
     times["simulate_s"] = perf_counter() - t
     np.savez_compressed(
-        OUT / "simulations.npz",
+        output / "simulations.npz",
         **{
             name + "_" + k: v
             for name, pair in zip(["train", "validation", "test"], splits)
@@ -215,9 +215,9 @@ def main():
             history.append([float(loss(net, train)), float(loss(net, val))])
         if history[-1][1] < best:
             best = history[-1][1]
-            torch.save(net.state_dict(), OUT / "checkpoint.pt")
+            torch.save(net.state_dict(), output / "checkpoint.pt")
     times["training_s"] = perf_counter() - t
-    net.load_state_dict(torch.load(OUT / "checkpoint.pt"))
+    net.load_state_dict(torch.load(output / "checkpoint.pt"))
     theta, x = splits[-1]
     t = perf_counter()
     draws = np.stack([draw(net, s, xx, rng, 1000) for xx in x])
@@ -234,7 +234,7 @@ def main():
         "timings": times,
     }
     np.savez_compressed(
-        OUT / "heldout_posteriors.npz", samples=draws, truth=theta, ranks=ranks
+        output / "heldout_posteriors.npz", samples=draws, truth=theta, ranks=ranks
     )
     fig, ax = plt.subplots(1, 2, figsize=(9, 3.5), layout="constrained")
     ax[0].plot(history)
@@ -246,14 +246,14 @@ def main():
         )
     ax[1].set(xlabel="Held-out rank fraction", ylabel="Count")
     ax[1].legend()
-    fig.savefig(OUT / "learning_calibration.png", dpi=150)
+    fig.savefig(output / "learning_calibration.png", dpi=150)
     plt.close(fig)
     for tag, xx in [("synthetic_0", x[0]), ("synthetic_1", x[1]), ("real", s.flux)]:
         t = perf_counter()
         ref, tau, accept, steps = mcmc(s, xx, rng)
         times[tag + "_mcmc_s"] = perf_counter() - t
         npe = draw(net, s, xx, rng, 4000)
-        np.savez_compressed(OUT / (tag + ".npz"), mcmc=ref, npe=npe, flux=xx)
+        np.savez_compressed(output / (tag + ".npz"), mcmc=ref, npe=npe, flux=xx)
         report[tag] = dict(
             mcmc=quant(ref),
             npe=quant(npe),
@@ -279,11 +279,12 @@ def main():
             l, h = np.quantile(pred, [0.025, 0.975], axis=0)
             ax[3].fill_between(s.phase * 24, l, h, color=color, alpha=0.35)
         ax[3].set(xlabel="Hours from midtransit", ylabel="Flux, 95% predictive bands")
-        fig.savefig(OUT / (tag + ".png"), dpi=150)
+        fig.savefig(output / (tag + ".png"), dpi=150)
         plt.close(fig)
-    pub = np.loadtxt(META / "K00929.01_samples.txt", skiprows=1)[:, [3, 2, 4]]
-    report["published"] = quant(pub)
-    (OUT / "diagnostics.json").write_text(json.dumps(report, indent=2))
+    if published_file is not None:
+        pub = np.loadtxt(published_file, skiprows=1)[:, [3, 2, 4]]
+        report["published"] = quant(pub)
+    (output / "diagnostics.json").write_text(json.dumps(report, indent=2))
 
 
 if __name__ == "__main__":

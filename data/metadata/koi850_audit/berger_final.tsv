@@ -1,0 +1,90 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T06:14:21 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T06:14:21	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F171%2F23&-out.all=&-out.max=500&ID=kic6291653	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_51710023
+#Name: J/AJ/171/23
+#Title: Gaia-Kepler-TESS host stellar properties catalog (Berger+, 2026)
+#INFO	ivoid=ivo://cds.vizier/j/aj/171/23	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/171/23	    IVOID of underlying data collection
+#INFO	creator=Berger T.A.	    First author or institution
+#INFO	cites=bibcode:2026AJ....171...23B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/171/23	    Dataset landing page
+#INFO	publication_date=2026-10-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_AJ_171_23_table1:
+#Name: J/AJ/171/23/table1
+#Title: Gaia-Kepler-TESS-Host stellar input parameters
+#Column	NEA	(A3)	Link to NASA Exoplanet Archive	[ucd=meta.ref.url]
+#Column	ID	(A13)	Star identifier; kic=Kepler (KIC, V/133), epic=K2 (EPIC, IV/34), tic=TESS (TIC, IV/39)	[ucd=meta.id;meta.main]
+#Column	GaiaDR3	(I19)	Gaia DR3 (I/355) source identifier	[ucd=meta.id]
+#Column	BPmag	(F7.4)	[5.37/21.04] Apparent Gaia DR3 blue passband magnitude	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F7.4)	[5.05/18.27] Apparent Gaia DR3 red passband magnitude	[ucd=phot.mag;em.opt.R]
+#Column	plx	(F8.4)	[0.1/145.74] Gaia DR3 parallax	[ucd=pos.parallax.trig]
+#Column	[Fe/H]	(F6.3)	[-4.59/0.85]? Metallicity	[ucd=phys.abund.Fe]
+#Column	r_[Fe/H]	(A6)	Reference for [Fe/H] (1)	[ucd=meta.ref;phys.abund.Fe]
+#Column	RUWE	(F6.3)	[0.51/41.61] Gaia DR3 RUWE value	[ucd=stat.error]
+#Column	Out	(A1)	*=Output parameters are available for this host star (link to Table 3)	[ucd=meta.ref.url]
+#Column	Npl	(I3)	Number of planets for this host star (link to Table 5)	[ucd=meta.number]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Star position from Simbad (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Star position from Simbad (declination part)	[ucd=pos.eq.dec;meta.main]
+NEA	ID	GaiaDR3	BPmag	RPmag	plx	[Fe/H]	r_[Fe/H]	RUWE	Out	Npl	Simbad	_RA	_DE
+ 	 	 	mag	mag	mas	[-]	 	 	 	 	 	deg	deg
+---	-------------	-------------------	-------	-------	--------	------	------	------	-	---	------	---------	---------
+NEA	kic6291653   	2077424210192781440	15.7549	14.6723	  1.0449	 0.127	apogee	 1.036	*	  1	Simbad	293.87809	+41.66175
+
+#Table	J_AJ_171_23_table3:
+#Name: J/AJ/171/23/table3
+#Title: Gaia-Kepler-TESS-Host stellar output parameters
+#Column	NEA	(A3)	Link to NASA Exoplanet Archive	[ucd=meta.ref.url]
+#Column	ID	(A13)	Star identifier; kic=Kepler (KIC, V/133), epic=K2 (EPIC, IV/34), tic=TESS (TIC, IV/39)	[ucd=meta.id;meta.main]
+#Column	Teff	(I5)	[2822/21755] Effective temperature	[ucd=phys.temperature.effective]
+#Column	logg	(F6.3)	[0.02/5.22] Log surface gravity	[ucd=phys.gravity]
+#Column	[Fe/H]	(F6.3)	[-2.44/0.43] Metallicity	[ucd=phys.abund.Z]
+#Column	M*	(E10.3)	[0.1/5] Stellar mass	[ucd=phys.mass]
+#Column	R*	(E10.3)	[0.12/163.34] Stellar radius	[ucd=phys.size.radius]
+#Column	rho*	(E9.2)	[2.36e-7/46.96] Stellar density relative to the Sun	[ucd=phys.density]
+#Column	L*	(E9.2)	[9.5e-4/2505] Stellar luminosity	[ucd=phys.luminosity]
+#Column	f_Age	(A5)	Flag on Age; True=uninformative age (1)	[ucd=meta.code;time.age]
+#Column	Age	(F7.4)	[0.001/26.84] Age	[ucd=time.age]
+#Column	Dist	(F8.3)	[6.83/8343.91] Distance	[ucd=pos.distance]
+#Column	AV	(F6.3)	[0/3.67] V band extinction	[ucd=phys.absorption]
+#Column	Npl	(I3)	Number of planets for this host star (link to Table 5)	[ucd=meta.number]
+NEA	ID	Teff	logg	[Fe/H]	M*	R*	rho*	L*	f_Age	Age	Dist	AV	Npl
+ 	 	K	[cm/s2]	[-]	Msun	Rsun	Sun	Lsun	 	Gyr	pc	mag	
+---	-------------	-----	------	------	----------	----------	---------	---------	-----	-------	--------	------	---
+NEA	kic6291653   	 5276	 4.463	 0.126	 8.752e-01	 8.992e-01	 1.17e+00	 5.73e-01	False	 9.5360	 954.513	 0.102	  1
+
+#Table	J_AJ_171_23_table5:
+#Name: J/AJ/171/23/table5
+#Title: Gaia-Kepler-TESS Planet parameters
+#Column	ID	(A13)	Star identifier; kic=Kepler (KIC, V/133), epic=K2 (EPIC, IV/34), tic=TESS (TIC, IV/39)	[ucd=meta.id.parent]
+#Column	Planet	(a16)	Planet identifier	[ucd=meta.id;meta.main]
+#Column	Disp	(A4)	Disposition (1)	[ucd=meta.code]
+#Column	Per	(F13.6)	[0.0/129995.7784] Orbital period	[ucd=time.period]
+#Column	Rp/R*	(F8.5)	[0.00322/0.53913] Planetary radius relative to the stellar radius	[ucd=phys.size.radius;arith.ratio]
+#Column	Rp	(F5.2)	[0.27/29.97] Planetary radius in Earth radii	[ucd=phys.size.radius]
+#Column	a	(F8.5)	[0.0/41.34829] Semimajor axis	[ucd=phys.size.smajAxis]
+#Column	Fp	(E9.2)	[0.0/276900.0] Planet incident flux relative to Earth	[ucd=phot.flux;arith.ratio]
+#Column	SimbadName	(a17)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Position of the planet from Simbad (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Position of the planet from Simbad (declination part)	[ucd=pos.eq.dec;meta.main]
+ID	Planet	Disp	Per	Rp/R*	Rp	a	Fp	SimbadName	_RA	_DE
+ 	 	 	d	 	Rgeo	AU	Earth	 	deg	deg
+-------------	----------------	----	-------------	--------	-----	--------	---------	-----------------	---------	---------
+kic6291653   	K00850.01       	CP  	    10.526295	 0.09514	 9.34	 0.08991	 7.08e+01	KOI-850.01       	293.87809	+41.66175
+

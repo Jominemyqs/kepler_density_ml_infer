@@ -1,0 +1,16 @@
+host,model,eligible,internal_qualified,cautions,gaia_rho,gaia_sigma,median_difference,log_density,crps,percentile
+830,M0,False,False,nearby Gaia DR2 neighbor or no inventory,,,,,,
+830,M1,False,False,nearby Gaia DR2 neighbor or no inventory,,,,,,
+830,M2,False,True,nearby Gaia DR2 neighbor or no inventory,,,,,,
+183,M0,False,False,known multiplicity/aperture caution,,,,,,
+183,M1,False,False,known multiplicity/aperture caution,,,,,,
+183,M2,False,False,known multiplicity/aperture caution,,,,,,
+7259,M0,False,False,no usable DR3 interval|astrometry insufficient,,,,,,
+7259,M1,False,False,no usable DR3 interval|astrometry insufficient,,,,,,
+7259,M2,False,False,no usable DR3 interval|astrometry insufficient,,,,,,
+188,M0,True,True,,2036.5773348061864,283.9353036129788,170.42354463439437,-7.005543600566567,125.74868133634578,0.3312839854623242
+188,M1,True,True,,2036.5773348061864,283.9353036129788,167.37370316374358,-7.000853627621372,125.09068246790719,0.3317951760107104
+188,M2,True,True,,2036.5773348061864,283.9353036129788,167.37370316374358,-7.000853627621372,125.09068246790719,0.3317951760107104
+850,M0,True,False,,1635.7363574841247,350.3219602091615,1283.4637091811574,-9.41377506296938,958.4206113053127,0.01745490179974822
+850,M1,True,False,,1635.7363574841247,350.3219602091615,1268.8209052020447,-9.381345033645735,948.5948966047476,0.018034667540530864
+850,M2,True,False,,1635.7363574841247,350.3219602091615,1270.9955465577232,-9.366928974958068,950.6589588997153,0.01819869523519832

@@ -1,0 +1,26 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "batman-package": "2.5.3",
+    "emcee": "3.1.6",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "source_fits": "\u661f\u9707\u5b66\u57fa\u51c6\u76ee\u6807/Kepler_4KOI_asteroseismic_segments.fits",
+  "source_fits_sha256": "f6bdf1dfb8fa108e01be4530c835c8128de446458125291ff6dc8a7f4ced0237",
+  "sha256": {
+    "results/koi98_full_window/data_98.npz": "161d363122b2cb478de1b6e305b8a86996f4dca15757e7fba82894e99e5d9e30",
+    "results/stellar_validation/physics_98.json": "1b0a5a4dd74782f796e62fa862b0e6da329e0a6681527d338f14d63de4d81909",
+    "results/stellar_validation/imaging_companions.csv": "c95d3b7e1387f699893ea6615996b3635d34d498cd6061b6d59b2f4e0d4d436e",
+    "results/koi98_correlated_noise/protocol.md": "7b8ac280db1905f56f986e971054947eac962aeff1c765dd64645b5da3475d8c",
+    "results/koi98_full_window/98_all_7500.npz": "946e729c70c373749dc3f48c393f4e970c2b46071adfba4274f8330bf3fc84b0",
+    "results/koi98_full_window/98_nodil_2400.npz": "37b89674e9967c2be3f07870f763503a2158b98ad5581f79792d8fc3af7315c5",
+    "results/koi98_full_window/98_omit1_7500.npz": "3648ec49633a0b9870930089f2d1f6e628afb5e5d1825a0870d917de5809662b",
+    "results/koi98_full_window/98_omit2_2400.npz": "f8742ccb817006ffff339ba4c941b86f76e3d40116daa27cf07d9dab6c203bca",
+    "results/koi98_full_window/98_omit3_hybrid1500.npz": "97a91dff8a6decab804cd988a1d1d1e551436ffed8c14c9b1ed1557a093f3e9d"
+  }
+}

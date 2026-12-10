@@ -1,0 +1,38 @@
+{
+  "checkpoints": [
+    [
+      1,
+      17291
+    ],
+    [
+      1,
+      52093
+    ],
+    [
+      2,
+      17291
+    ],
+    [
+      2,
+      52093
+    ]
+  ],
+  "training": 8160,
+  "observations": [
+    "GI01",
+    "NI20",
+    "NB20",
+    "GI20",
+    "GB20",
+    "NI21",
+    "NB21",
+    "GI21",
+    "GB21"
+  ],
+  "methods": [
+    "legacy",
+    "winner",
+    "mixture"
+  ],
+  "scope": "Secondary raw distribution only. Fixed seeds common across checkpoints; same anchored chart allocations and 2048 proposal draws. Use original matched references and raw fidelity gate. No impact on primary importance diagnostics, case selection or advancement rule."
+}

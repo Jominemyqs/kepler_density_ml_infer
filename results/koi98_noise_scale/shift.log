@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]),'--image' in sys.argv,'--shift' in sys.argv)
+                                            ^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '98_omit1'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]),'--image' in sys.argv,'--shift' in sys.argv)
+                                            ^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '98_omit2'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]),'--image' in sys.argv,'--shift' in sys.argv)
+                                            ^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '98_all'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]),'--image' in sys.argv,'--shift' in sys.argv)
+                                            ^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '98_omit1'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]),'--image' in sys.argv,'--shift' in sys.argv)
+                                            ^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '98_all'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':
+                             
+ValueError: invalid literal for int() with base 10: '98_omit3'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':
+                             
+ValueError: invalid literal for int() with base 10: '98_omit2'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':
+                             
+ValueError: invalid literal for int() with base 10: '98_omit3'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':
+                             
+ValueError: invalid literal for int() with base 10: '98_nodil'
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_scale.py", line 140, in <module>
+    if __name__=='__main__':
+                             
+ValueError: invalid literal for int() with base 10: '98_nodil'

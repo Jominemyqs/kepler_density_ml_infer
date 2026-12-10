@@ -1,0 +1,39 @@
+P2 grazing 1600 False
+P3tight typical 1600 True
+P2 typical 1600 True
+P3tight real 1600 True
+P2 real 1600 True
+P3weak real 1600 True
+P1 upper 1600 True
+P1 typical 1600 True
+P3weak typical 1600 True
+P1 lower 1600 False
+P0 typical 1600 True
+P0 upper 1600 True
+P0 lower 1600 True
+P2 grazing 3600 False
+P1 lower 3600 False
+P2 grazing 8000 False
+P1 lower 8000 False
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_prior_chains.py", line 31, in <module>
+    ],
+^^^^^^^
+  File "/Users/qiushiyu/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/qiushiyu/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/qiushiyu/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/qiushiyu/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/qiushiyu/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_prior_chains.py", line 25, in one
+    key,
+^^^^^^^^^
+RuntimeError: reference requires inspection: P2 grazing

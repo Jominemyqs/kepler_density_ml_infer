@@ -1,0 +1,7 @@
+arch,criterion,n,TP,FN,FP,TN,flag_rate64
+MDN,geometry_flag,15,5,8,0,2,0.34375
+MDN,weight_flag,15,7,6,0,2,0.671875
+MDN,flag,15,7,6,0,2,0.6875
+NSF,geometry_flag,15,5,9,0,1,0.34375
+NSF,weight_flag,15,7,7,0,1,0.6875
+NSF,flag,15,7,7,0,1,0.6875

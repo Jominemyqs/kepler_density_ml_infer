@@ -1,0 +1,4 @@
+quarter,start_time,end_time,crowdsap,flfrcsap,channel,season,url
+5,443.48047852,475.01044637,0.9916,0.9768,33,3,https://archive.stsci.edu/missions/kepler/lightcurves/0114/011446443/kplr011446443-2010111051353_slc.fits
+5,476.27736658,503.90447787,0.9916,0.9768,33,3,https://archive.stsci.edu/missions/kepler/lightcurves/0114/011446443/kplr011446443-2010140023957_slc.fits
+5,504.59924166,538.17253221,0.9916,0.9768,33,3,https://archive.stsci.edu/missions/kepler/lightcurves/0114/011446443/kplr011446443-2010174090439_slc.fits

@@ -1,0 +1,2 @@
+source_id,teff_gspphot,logg_gspphot,logg_gspphot_lower,logg_gspphot_upper,radius_gspphot,radius_gspphot_lower,radius_gspphot_upper,libname_gspphot,mass_flame,mass_flame_lower,mass_flame_upper,radius_flame,radius_flame_lower,radius_flame_upper,flags_flame,logg_gspspec,flags_gspspec
+2077424210192781440,5060.5464,4.4313,4.4189,4.4423,0.9753,0.9557,0.9997,PHOENIX,,,,0.9676616,0.938204,0.99498683,20,,

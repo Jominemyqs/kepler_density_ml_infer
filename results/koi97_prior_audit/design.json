@@ -1,0 +1,132 @@
+{
+  "settings": {
+    "P0": [
+      [
+        2.1,
+        3.4
+      ],
+      [
+        0.15,
+        0.85
+      ],
+      [
+        0.055,
+        0.12
+      ],
+      1.0
+    ],
+    "P1": [
+      [
+        1.5,
+        4.0
+      ],
+      [
+        0.15,
+        0.85
+      ],
+      [
+        0.055,
+        0.12
+      ],
+      1.0
+    ],
+    "P2": [
+      [
+        2.1,
+        3.4
+      ],
+      [
+        0.02,
+        0.98
+      ],
+      [
+        0.025,
+        0.18
+      ],
+      1.0
+    ],
+    "P3tight": [
+      [
+        2.1,
+        3.4
+      ],
+      [
+        0.15,
+        0.85
+      ],
+      [
+        0.055,
+        0.12
+      ],
+      0.5
+    ],
+    "P3weak": [
+      [
+        2.1,
+        3.4
+      ],
+      [
+        0.15,
+        0.85
+      ],
+      [
+        0.055,
+        0.12
+      ],
+      1.5
+    ]
+  },
+  "sizes": {
+    "train": 2048,
+    "validation": 192,
+    "test": 192
+  },
+  "seeds": {
+    "train": 807314,
+    "validation": 807315,
+    "test": 807316,
+    "stress": 807317
+  },
+  "training_seed": 17291,
+  "archs": [
+    "MDN",
+    "NSF"
+  ],
+  "variants": [
+    "orbit-first",
+    "shape-first"
+  ],
+  "npe": "same archived width-64 configurations, early stopping by validation physical NLL",
+  "design": "paired random streams across arms; typical=test index 0 (unselected), stress=first accepted original simulator draw in each condition, independent of model predictions",
+  "stress": "lower/upper: true physical log-density within 0.04 dex of current bound AND apparent density beyond that bound; grazing: b>1-r",
+  "observation": "condition on original OOT baseline and fixed R1; report edge/outer model deficits, no rejection on flux or on inference outcomes",
+  "support": "inherited apparent log-density [1.4,4.1]; standardized eclipse components (-12,12) fixed in original measurement units; detached orbit",
+  "calibration": "unselected test set 192 per arm. Marginal equal-tail 68/95%, ranks. Same validation-selected epoch protocol. One training seed pilot.",
+  "cases": {
+    "P0": [
+      "real",
+      "typical",
+      "lower",
+      "upper"
+    ],
+    "P1": [
+      "real",
+      "typical",
+      "lower",
+      "upper"
+    ],
+    "P2": [
+      "real",
+      "typical",
+      "grazing"
+    ],
+    "P3tight": [
+      "real",
+      "typical"
+    ],
+    "P3weak": [
+      "real",
+      "typical"
+    ]
+  }
+}

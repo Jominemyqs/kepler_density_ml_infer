@@ -1,0 +1,20 @@
+test_alpha_inverse_and_uniform_volume (test_koi97_diagnostics.ModelDiagnosticsTests.test_alpha_inverse_and_uniform_volume) ... ok
+test_baseline_matches_archived_fold (test_koi97_diagnostics.ModelDiagnosticsTests.test_baseline_matches_archived_fold) ... ok
+test_eclipse_measure_and_density (test_koi97_diagnostics.ModelDiagnosticsTests.test_eclipse_measure_and_density) ... ok
+test_marginal_likelihood_against_dense_covariance (test_koi97_diagnostics.ModelDiagnosticsTests.test_marginal_likelihood_against_dense_covariance) ... ok
+test_multiplicative_profile (test_koi97_diagnostics.ModelDiagnosticsTests.test_multiplicative_profile) ... ok
+test_timing_is_epoch_dependent (test_koi97_diagnostics.ModelDiagnosticsTests.test_timing_is_epoch_dependent) ... ok
+test_finite_exposure (test_pipeline.PipelineTests.test_finite_exposure) ... ok
+test_identifiers (test_pipeline.PipelineTests.test_identifiers) ... ok
+test_physics (test_pipeline.PipelineTests.test_physics) ... ok
+test_posterior (test_pipeline.PipelineTests.test_posterior) ... ok
+test_simulated_noise (test_pipeline.PipelineTests.test_simulated_noise) ... ok
+test_times (test_pipeline.PipelineTests.test_times) ... ok
+test_geometry (test_shared.SharedSegmentsTests.test_geometry) ... ok
+test_injection_masks (test_shared.SharedSegmentsTests.test_injection_masks) ... ok
+test_selected_ephemeris (test_shared.SharedSegmentsTests.test_selected_ephemeris) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.498s
+
+OK

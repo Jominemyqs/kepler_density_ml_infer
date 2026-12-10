@@ -1,0 +1,49 @@
+test_both_conditional_distributions (test_koi97_benchmark.BenchmarkTests.test_both_conditional_distributions) ... ok
+test_boundary_proposal_change_of_variables (test_koi97_benchmark.BenchmarkTests.test_boundary_proposal_change_of_variables) ... ok
+test_full_window_likelihood_ratio (test_koi97_benchmark.BenchmarkTests.test_full_window_likelihood_ratio) ... ok
+test_support_map_and_jacobian (test_koi97_benchmark.BenchmarkTests.test_support_map_and_jacobian) ... ok
+test_unbinned_replay_uses_same_synthetic_cadences (test_koi97_benchmark.BenchmarkTests.test_unbinned_replay_uses_same_synthetic_cadences) ... ok
+test_nested_support_and_guide (test_koi97_density_scan.DensityScanTests.test_nested_support_and_guide) ... ok
+test_trace_and_tail_counts (test_koi97_density_scan.DensityScanTests.test_trace_and_tail_counts) ... ok
+test_umbrella_reweighting_known_gaussian (test_koi97_density_scan.DensityScanTests.test_umbrella_reweighting_known_gaussian) ... ok
+test_alpha_inverse_and_uniform_volume (test_koi97_diagnostics.ModelDiagnosticsTests.test_alpha_inverse_and_uniform_volume) ... ok
+test_baseline_matches_archived_fold (test_koi97_diagnostics.ModelDiagnosticsTests.test_baseline_matches_archived_fold) ... ok
+test_eclipse_measure_and_density (test_koi97_diagnostics.ModelDiagnosticsTests.test_eclipse_measure_and_density) ... ok
+test_marginal_likelihood_against_dense_covariance (test_koi97_diagnostics.ModelDiagnosticsTests.test_marginal_likelihood_against_dense_covariance) ... ok
+test_multiplicative_profile (test_koi97_diagnostics.ModelDiagnosticsTests.test_multiplicative_profile) ... ok
+test_timing_is_epoch_dependent (test_koi97_diagnostics.ModelDiagnosticsTests.test_timing_is_epoch_dependent) ... ok
+test_bounds_roundtrip (test_koi97_expanded.ExpandedExperimentTests.test_bounds_roundtrip) ... ok
+test_conditioning_matches_full_window_ratio (test_koi97_expanded.ExpandedExperimentTests.test_conditioning_matches_full_window_ratio) ... ok
+test_exposure_and_projection (test_koi97_expanded.ExpandedExperimentTests.test_exposure_and_projection) ... ok
+test_fixed_stage_shares_same_noise (test_koi97_expanded.ExpandedExperimentTests.test_fixed_stage_shares_same_noise) ... ok
+test_gaussian_event_moments (test_koi97_expanded.ExpandedExperimentTests.test_gaussian_event_moments) ... ok
+test_generating_prior (test_koi97_expanded.ExpandedExperimentTests.test_generating_prior) ... ok
+test_both_edges_and_physical_jacobian (test_koi97_orbit_bounds.OrbitBoundsTests.test_both_edges_and_physical_jacobian) ... ok
+test_delayed_proposal_anchor_and_depth_variance (test_koi97_orbit_bounds.OrbitBoundsTests.test_delayed_proposal_anchor_and_depth_variance) ... ok
+test_tail_orbits (test_koi97_orbit_bounds.OrbitBoundsTests.test_tail_orbits) ... ok
+test_historical_control_and_eclipse_measure (test_koi97_prior_audit.PriorAuditTests.test_historical_control_and_eclipse_measure) ... ok
+test_profile_proposal_change_of_measure (test_koi97_prior_audit.PriorAuditTests.test_profile_proposal_change_of_measure) ... ok
+test_transforms_outside_pilot (test_koi97_prior_audit.PriorAuditTests.test_transforms_outside_pilot) ... ok
+test_zero_width_conditional_orbit (test_koi97_prior_audit.PriorAuditTests.test_zero_width_conditional_orbit) ... ok
+test_forward_operators (test_koi97_projection.ProjectionTests.test_forward_operators) ... ok
+test_cdf_and_direct_limb_coordinate (test_koi97_ridge.RidgeTests.test_cdf_and_direct_limb_coordinate) ... ok
+test_event_dispersion_proxy_against_direct_offset_integration (test_koi97_ridge.RidgeTests.test_event_dispersion_proxy_against_direct_offset_integration) ... ok
+test_reordered_physical_jacobian (test_koi97_ridge.RidgeTests.test_reordered_physical_jacobian) ... ok
+test_conditional_variance_kernel (test_koi97_robust.RobustTests.test_conditional_variance_kernel) ... ok
+test_feature_observation_only_and_dominance (test_koi97_robust.RobustTests.test_feature_observation_only_and_dominance) ... ok
+test_guard_exposure_and_continuum (test_koi97_robust.RobustTests.test_guard_exposure_and_continuum) ... ok
+test_raw_pair_and_revised_summary (test_koi97_robust.RobustTests.test_raw_pair_and_revised_summary) ... ok
+test_finite_exposure (test_pipeline.PipelineTests.test_finite_exposure) ... ok
+test_identifiers (test_pipeline.PipelineTests.test_identifiers) ... ok
+test_physics (test_pipeline.PipelineTests.test_physics) ... ok
+test_posterior (test_pipeline.PipelineTests.test_posterior) ... ok
+test_simulated_noise (test_pipeline.PipelineTests.test_simulated_noise) ... ok
+test_times (test_pipeline.PipelineTests.test_times) ... ok
+test_geometry (test_shared.SharedSegmentsTests.test_geometry) ... ok
+test_injection_masks (test_shared.SharedSegmentsTests.test_injection_masks) ... ok
+test_selected_ephemeris (test_shared.SharedSegmentsTests.test_selected_ephemeris) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 4.636s
+
+OK

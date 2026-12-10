@@ -1,0 +1,2 @@
+case,file,passed,selected,max_rhat,min_ess,seconds
+near1,near1_delayed2800.json,True,True,1.0055069242086634,1330.743044162201,476.8875750419684

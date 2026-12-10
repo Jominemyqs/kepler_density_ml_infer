@@ -1,0 +1,6 @@
+# KOI-98.01 short-time noise protocol
+
+Use the archived full-window design, orders, eclipse information, dilution, and event-depth distribution. Compare N0, exponential N1 and exact Matérn-3/2 N2 on the three previously disclosed contiguous blocks. Include the catalog formal white variance under all models. GP processes are stationary within, and independent across, events. Independent uniform log priors on RMS [1,250] ppm and kernel scale [0.5,30] min are fixed across folds. Bounds restrict variability on transit-duration scales and resolve down to approximately half an exposure. Define the covariance at the sampled exposure-averaged fluxes. Hyperparameters inferred on the training flux only. Fit every kernel, without a winner selection on these blocks. Use the previously reported block and residual diagnostics as retrospective cross-validation; fresh synthetic random seeds are separate.
+
+Compare normalized joint block log scores, fold residual RMS (84 bins), OOT scatter, lag-1 and depth projection dispersion. External density excluded from fitting. Compare all-event no dilution and an alternative Furlan Table 9 primary-host correction factor. Report intervals in physical density. Evaluate repeated synthetic coverage separately and state which parameters/design are randomized. Record limitations of finite posterior and predictive integration.
+

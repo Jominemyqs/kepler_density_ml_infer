@@ -1,0 +1,72 @@
+[
+  {
+    "kic": 5436161,
+    "mode": "source",
+    "exitcode": 0
+  },
+  {
+    "kic": 5436161,
+    "mode": "circular",
+    "exitcode": 0
+  },
+  {
+    "kic": 5683743,
+    "mode": "source",
+    "exitcode": 0
+  },
+  {
+    "kic": 5683743,
+    "mode": "circular",
+    "exitcode": 0
+  },
+  {
+    "kic": 9166862,
+    "mode": "source",
+    "exitcode": 0
+  },
+  {
+    "kic": 9166862,
+    "mode": "circular",
+    "exitcode": 0
+  },
+  {
+    "kic": 9166862,
+    "mode": "unit",
+    "exitcode": 0
+  },
+  {
+    "kic": 10874614,
+    "mode": "source",
+    "exitcode": 0
+  },
+  {
+    "kic": 10874614,
+    "mode": "circular",
+    "exitcode": 0
+  },
+  {
+    "kic": 11414511,
+    "mode": "source",
+    "exitcode": 0
+  },
+  {
+    "kic": 11414511,
+    "mode": "circular",
+    "exitcode": 0
+  },
+  {
+    "kic": 11414511,
+    "mode": "unit",
+    "exitcode": 0
+  },
+  {
+    "kic": 11502867,
+    "mode": "source",
+    "exitcode": 0
+  },
+  {
+    "kic": 11502867,
+    "mode": "circular",
+    "exitcode": 0
+  }
+]

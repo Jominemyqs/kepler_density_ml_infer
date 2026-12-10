@@ -1,0 +1,88 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T06:13:34 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T06:13:34	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/171/23&-c=293.87811%2041.66177&-c.rs=3&-out.all&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=293.878110+41.661770,rs=3.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_51710023
+#Name: J/AJ/171/23
+#Title: Gaia-Kepler-TESS host stellar properties catalog (Berger+, 2026)
+#INFO	ivoid=ivo://cds.vizier/j/aj/171/23	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/171/23	    IVOID of underlying data collection
+#INFO	creator=Berger T.A.	    First author or institution
+#INFO	cites=bibcode:2026AJ....171...23B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/171/23	    Dataset landing page
+#INFO	publication_date=2026-10-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_AJ_171_23_table1:
+#Name: J/AJ/171/23/table1
+#Title: Gaia-Kepler-TESS-Host stellar input parameters
+#Column	_r	(F4.2)	Distance from center (293.87811+41.66177)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	NEA	(A3)	Link to NASA Exoplanet Archive	[ucd=meta.ref.url]
+#Column	ID	(A13)	Star identifier; kic=Kepler (KIC, V/133), epic=K2 (EPIC, IV/34), tic=TESS (TIC, IV/39)	[ucd=meta.id;meta.main]
+#Column	GaiaDR3	(I19)	Gaia DR3 (I/355) source identifier	[ucd=meta.id]
+#Column	BPmag	(F7.4)	[5.37/21.04] Apparent Gaia DR3 blue passband magnitude	[ucd=phot.mag;em.opt.B]
+#Column	e_BPmag	(F7.4)	[2.8e-3/0.17] Uncertainty in BPmag	[ucd=stat.error;phot.mag;em.opt.B]
+#Column	RPmag	(F7.4)	[5.05/18.27] Apparent Gaia DR3 red passband magnitude	[ucd=phot.mag;em.opt.R]
+#Column	e_RPmag	(F7.4)	[3.8e-3/0.09] Uncertainty in RPmag	[ucd=stat.error;phot.mag;em.opt.R]
+#Column	plx	(F8.4)	[0.1/145.74] Gaia DR3 parallax	[ucd=pos.parallax.trig]
+#Column	e_plx	(F7.4)	[7.8e-3/0.58] Uncertainty in plx	[ucd=stat.error;pos.parallax]
+#Column	[Fe/H]	(F6.3)	[-4.59/0.85]? Metallicity	[ucd=phys.abund.Fe]
+#Column	e_[Fe/H]	(F6.3)	[0.15]? Uncertainty in [Fe/H]	[ucd=stat.error;phys.abund.Fe]
+#Column	r_[Fe/H]	(A6)	Reference for [Fe/H] (1)	[ucd=meta.ref;phys.abund.Fe]
+#Column	RUWE	(F6.3)	[0.51/41.61] Gaia DR3 RUWE value	[ucd=stat.error]
+#Column	Out	(A1)	*=Output parameters are available for this host star (link to Table 3)	[ucd=meta.ref.url]
+#Column	Npl	(I3)	Number of planets for this host star (link to Table 5)	[ucd=meta.number]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Star position from Simbad (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Star position from Simbad (declination part)	[ucd=pos.eq.dec;meta.main]
+_r	recno	NEA	ID	GaiaDR3	BPmag	e_BPmag	RPmag	e_RPmag	plx	e_plx	[Fe/H]	e_[Fe/H]	r_[Fe/H]	RUWE	Out	Npl	Simbad	_RA	_DE
+arcsec	 	 	 	 	mag	mag	mag	mag	mas	mas	[-]	[-]	 	 	 	 	 	deg	deg
+----	--------	---	-------------	-------------------	-------	-------	-------	-------	--------	-------	------	------	------	------	-	---	------	---------	---------
+0.09	    2031	NEA	kic6291653   	2077424210192781440	15.7549	 0.0033	14.6723	 0.0041	  1.0449	 0.0243	 0.127	 0.150	apogee	 1.036	*	  1	Simbad	293.87809	+41.66175
+
+#Table	J_AJ_171_23_table5:
+#Name: J/AJ/171/23/table5
+#Title: Gaia-Kepler-TESS Planet parameters
+#Column	_r	(F4.2)	Distance from center (293.87811+41.66177)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	ID	(A13)	Star identifier; kic=Kepler (KIC, V/133), epic=K2 (EPIC, IV/34), tic=TESS (TIC, IV/39)	[ucd=meta.id.parent]
+#Column	Planet	(a16)	Planet identifier	[ucd=meta.id;meta.main]
+#Column	Disp	(A4)	Disposition (1)	[ucd=meta.code]
+#Column	Per	(F13.6)	[0.0/129995.7784] Orbital period	[ucd=time.period]
+#Column	E_Per	(E9.2)	[0.0/0.1416] Upper uncertainty in Per	[ucd=stat.error;stat.max;time.period]
+#Column	e_Per	(E9.2)	[0.0/0.1416] Lower uncertainty in Per	[ucd=stat.error;stat.min;time.period]
+#Column	Rp/R*	(F8.5)	[0.00322/0.53913] Planetary radius relative to the stellar radius	[ucd=phys.size.radius;arith.ratio]
+#Column	E_Rp/R*	(E8.1)	[0.0/72.6] Upper uncertainty in Rp/R*	[ucd=stat.error;stat.max;phys.size.radius]
+#Column	e_Rp/R*	(E8.1)	[0.0/6.68] Lower uncertainty in Rp/R*	[ucd=stat.error;stat.min;phys.size.radius]
+#Column	Rp	(F5.2)	[0.27/29.97] Planetary radius in Earth radii	[ucd=phys.size.radius]
+#Column	E_Rp	(F8.2)	[0.0/16123.34] Upper uncertainty in Rp	[ucd=stat.error;stat.max;phys.size.radius]
+#Column	e_Rp	(F6.2)	[0.0/651.51] Lower uncertainty in Rp	[ucd=stat.error;stat.min;phys.size.radius]
+#Column	a	(F8.5)	[0.0/41.34829] Semimajor axis	[ucd=phys.size.smajAxis]
+#Column	E_a	(F8.5)	[0.0/0.72422] Upper uncertainty in a	[ucd=stat.error;stat.max;phys.size.smajAxis]
+#Column	e_a	(F8.5)	[0.0/0.49963] Lower uncertainty in a	[ucd=stat.error;stat.min;phys.size.smajAxis]
+#Column	Fp	(E9.2)	[0.0/276900.0] Planet incident flux relative to Earth	[ucd=phot.flux;arith.ratio]
+#Column	E_Fp	(E9.2)	[0.0/211400.0] Upper uncertainty in Fp	[ucd=stat.error;stat.max;phot.flux]
+#Column	e_Fp	(E9.2)	[0.0/87010.0] Lower uncertainty in Fp	[ucd=stat.error;stat.min;phys.flux]
+#Column	SimbadName	(a17)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Position of the planet from Simbad (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Position of the planet from Simbad (declination part)	[ucd=pos.eq.dec;meta.main]
+_r	recno	ID	Planet	Disp	Per	E_Per	e_Per	Rp/R*	E_Rp/R*	e_Rp/R*	Rp	E_Rp	e_Rp	a	E_a	e_a	Fp	E_Fp	e_Fp	SimbadName	_RA	_DE
+arcsec	 	 	 	 	d	d	d	 	 	 	Rgeo	Rgeo	Rgeo	AU	AU	AU	Earth	Earth	Earth	 	deg	deg
+----	--------	-------------	----------------	----	-------------	---------	---------	--------	--------	--------	-----	--------	------	--------	--------	--------	---------	---------	---------	-----------------	---------	---------
+0.09	     110	kic6291653   	K00850.01       	CP  	    10.526295	 1.78e-06	 1.78e-06	 0.09514	 5.9e-04	 1.5e-03	 9.34	    0.55	  0.43	 0.08991	 0.00186	 0.00265	 7.08e+01	 5.00e+00	 5.66e+00	KOI-850.01       	293.87809	+41.66175
+

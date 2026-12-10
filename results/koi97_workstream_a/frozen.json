@@ -1,0 +1,56 @@
+{
+  "train_n": 8160,
+  "train_files": {
+    "pilot": "b9f336df49f0964c71d8d1ec850b56d6dcb4f5f36faf721d57c4da1edd504c9a",
+    "train1": "76b65cf275e625761b82d939ffb1b4130f92d17631caa39fa82464d89050de47",
+    "train2": "913b22db08c1709add1eb04e12664b230a8d5a88860a2cedd94ebae84b5faa05",
+    "train3": "1ca2a194c0196549cab911ec7f0fb5555c6d8e5bb275fb43272a6801d5653b6f",
+    "train4": "3bcff0e697b9127778f1537827e1c843d91671d180e39428a8a180c44d69c1cb",
+    "train5": "2c8f0911f3ccae7a2002d651cdac3c30ab47c0cdaf05356e1d8a70dc224338c7",
+    "train6": "7d13a0eb897a944408bc47984d1277344eeca88cabd12bbc8ef828cc1ec384d7"
+  },
+  "validation_sha256": "b99ea7bf678b0a4e878352b2a18acd3ac563690d551e65adeb7849e66d0ac076",
+  "seeds": [
+    17291,
+    52093,
+    78103
+  ],
+  "architectures": [
+    "MDN",
+    "NSF"
+  ],
+  "variants": {
+    "MDN": 1,
+    "NSF": 1
+  },
+  "checkpoints": {
+    "R1_MDN_1_corrected_17291.pt": "9b9da4ea3ca8163bcc6ebffba8dd09366b66cc90aa28ced06fd13b7975258752",
+    "R1_MDN_1_corrected_52093.pt": "26ed8fdeb0053f037761a5948efd9a582f7d15131f7983ab33896c7c32c1c3f2",
+    "R1_MDN_1_corrected_78103.pt": "5c99f29a91d8ee11172d4a1cca788bf286fc49d94c8774bc8604db1de03629e0",
+    "R1_MDN_1_original_17291.pt": "b2259b7b4b2cb7fb83a7e5473a631ee000164273f9200e2b11515cbd363089d8",
+    "R1_MDN_1_original_52093.pt": "521a1f170bc56e89166dd4f8f1f21a5a36b27cb10fc0b0025e1e9cb0782c4da7",
+    "R1_MDN_1_original_78103.pt": "eb9158d37dd5887bcc9dcda3c18a0605612c1b33816625ba6a900e2d39d9099e",
+    "R1_NSF_1_corrected_17291.pt": "48b08f59f0e660d8111a64cdb4c044fe22bc1666ee122ee63f08ea5c02b85e30",
+    "R1_NSF_1_corrected_52093.pt": "d0aa9095cd5b9e4a7d11da7fa0bbcb5a973363459eab46cdb956e3579d6cebe4",
+    "R1_NSF_1_corrected_78103.pt": "4bf82475956a711c437f4c17b4f4432b859ccb218b48e7a938bc4ec971e8de68",
+    "R1_NSF_1_original_17291.pt": "616517701370eb44c01c2f11dd9b73c13341ebfe11499b5fd1124162e88c0663",
+    "R1_NSF_1_original_52093.pt": "aa6bd5ae256ef8aaade954f8a6ef5f989df9f2d9efe34b52be4d1d06a864c9ac",
+    "R1_NSF_1_original_78103.pt": "c02905970830bfee074036772e306011bda0c6e74de657c7aa6f242d5b8b9488"
+  },
+  "blind_seed": 930715,
+  "cases": [
+    "lower1",
+    "lower2",
+    "lower3",
+    "upper1",
+    "upper2",
+    "upper3",
+    "interior1",
+    "interior2",
+    "interior3"
+  ],
+  "development": "archbench independent case 345 only",
+  "selection": "log10 physical density in [2.1,2.125], [3.375,3.4], or [2.5,3.0]; third member of each edge also requires true apparent density beyond the corresponding physical limit",
+  "metrics": "primary paired whitened 64-direction SW1, comparison to split reference; secondary incompatibility mass (plug-in diagnostic), q2 and rho median shifts, ridge quartile mass; seed variation",
+  "pilot_gate": "both architectures: median across seeds of SW decreases for >=2/3 cases in EACH edge, median absolute conflict error falls in each edge, and interior median SW increase <= median split-chain SW floor. Require all Rhat<=1.01, min ESS>=400. Descriptive pilot, no population coverage conclusion."
+}

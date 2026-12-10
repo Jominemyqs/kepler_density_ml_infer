@@ -1,0 +1,8 @@
+kic,host,route,status,released,orbit_source,imaging,n_planets,rhat,ess,chain_pass,numeric_pass,noise_pass,pp_pass,q025,q16,median,q84,q975
+5436161,4351,full,evaluated,False,WangFord2011,,1.0,1.9122252993105773,47.27438612517467,False,True,False,False,,,,,
+5683743,412,full,evaluated,False,Coughlin2012_CLM_ecc,,1.0,1.0436388430873613,150.02764215687048,False,True,False,False,,,,,
+6946199,1359,withhold,insufficient events across chronological blocks; insufficient events across chronological blocks,False,,,,,,,,,,,,,,
+9166862,931,fold,evaluated,False,Shabram2016,1.0206,1.0,1.0906312371467968,73.17431614180057,False,True,True,False,,,,,
+10874614,17,full,evaluated,False,Shabram2016,,1.0,1.0271084629565619,253.4847189480216,False,True,True,False,,,,,
+11414511,767,full,evaluated,False,Shabram2016,1.0042,1.0,1.0050610801509685,982.0342626051565,True,True,True,False,,,,,
+11502867,195,fold,evaluated,True,Coughlin2012_CLM_ecc,,1.0,1.0032201274769923,2100.1634979408873,True,True,True,True,2688.7870308697493,3718.332857908823,5308.919376879941,8119.799109989712,12686.57244092335

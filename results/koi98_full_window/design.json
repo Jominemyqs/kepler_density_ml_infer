@@ -1,0 +1,33 @@
+{
+  "member": "\u661f\u9707\u5b66\u57fa\u51c6\u76ee\u6807/Kepler_4KOI_asteroseismic_segments.fits",
+  "sha256": "f6bdf1dfb8fa108e01be4530c835c8128de446458125291ff6dc8a7f4ced0237",
+  "holdout_quarters": [
+    [
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      7,
+      8,
+      9
+    ],
+    [
+      10,
+      11,
+      12,
+      13
+    ]
+  ],
+  "primary": "all events, measured dilution, random event depth and multiplicative polynomial baseline",
+  "comparisons": [
+    "three disjoint contiguous quarter blocks, each predicted from the other two",
+    "no dilution",
+    "same 82 fit epochs as the folded study",
+    "fixed zero depth scatter"
+  ],
+  "gate": "max split rank/folded Rhat <= 1.01, min integrated ESS >= 400",
+  "stability": "report median displacement and 68% half-width ratio; descriptive flag if >0.5 folded half-width or ratio outside [0.8,1.25]",
+  "conditioning": "upstream masks, normalization, orders and event selection fixed"
+}

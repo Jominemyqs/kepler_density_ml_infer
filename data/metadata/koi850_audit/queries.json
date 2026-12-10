@@ -1,0 +1,32 @@
+[
+  {
+    "file": "furlan_exact.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F71&-out.all=&-out.max=500&KOI=850",
+    "retrieved": "2026-12-08T06:10:39.313156+00:00",
+    "sha256": "f57a8034b42712760783f35a4f59dc2f93e8ee05fc1d353960e5e162a24ddc04"
+  },
+  {
+    "file": "sophie.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F587%2FA64%2Ftable1&-out.all=&-out.max=500&KOI=850.01",
+    "retrieved": "2026-12-08T06:10:39.275692+00:00",
+    "sha256": "f2f3c73e1e528acfc0cc0e4ca3e1bdb0041b28461539e6c2c3de39a68c01ebc4"
+  },
+  {
+    "file": "gaia_cone.csv",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cparallax%2Cparallax_error%2Cruwe%2Cduplicated_source%2Cvisibility_periods_used%2Castrometric_params_solved%2Castrometric_excess_noise_sig%2Cipd_frac_multi_peak%2Cnon_single_star%2Cradial_velocity%2Crv_nb_transits+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C293.87811%2C41.66177%2C0.005555556%29%29",
+    "retrieved": "2026-12-08T06:10:41.711854+00:00",
+    "sha256": "f5039699fc4c4bdefab06e1546232a8570c41035f4d80f52048b4f7726d949f7"
+  },
+  {
+    "file": "ps.csv",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+pl_name%2Chostname%2Cpl_refname%2Cpl_orbper%2Cpl_orbeccen%2Cpl_orbeccenerr1%2Cpl_orbeccenerr2%2Cpl_rvamp%2Cpl_rvamperr1%2Cpl_bmassj%2Cpl_bmassprov%2Crv_flag%2Cst_radv%2Cst_radverr1+FROM+ps+WHERE+pl_name%3D%27Kepler-702+b%27",
+    "retrieved": "2026-12-08T06:10:40.400615+00:00",
+    "sha256": "bb19372783483768bb8813640a1b39ac9a38116f764016f5cea5e709f83c49da"
+  },
+  {
+    "file": "ps_tables.csv",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables+WHERE+table_name+like+%27%25rv%25%27",
+    "retrieved": "2026-12-08T06:10:40.426904+00:00",
+    "sha256": "18a733a6f3b1354166f22b7083c20e66f341f73957dd7541b0a3aedd86ae580d"
+  }
+]

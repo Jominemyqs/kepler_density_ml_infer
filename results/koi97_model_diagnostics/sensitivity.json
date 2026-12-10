@@ -1,0 +1,24 @@
+{
+  "free_ld_event_bootstrap_density": [
+    226.94646617770576,
+    229.32006929678303,
+    231.8011307409106,
+    234.16368255329138,
+    236.9061986808666
+  ],
+  "feature_samples": 643,
+  "all_masked_feature": 3,
+  "feature_coverage_ratio": 0.9524364343095716,
+  "feature_spearman": {
+    "order": -0.20503494313137033,
+    "trend_center_ppm": -0.05721386492741426,
+    "egress_n": -0.026179166134695862,
+    "oot_z_sd": -0.09082421628445192,
+    "epoch": -0.03993530401851462
+  },
+  "profile_max_qr_residual_difference": 4.1156522634366866e-12,
+  "profile_max_normalized_score": 4.174625620344949e-11,
+  "max_interpolation_ppm": 0.07907515497951323,
+  "rms_interpolation_ppm": 0.003122661201097269,
+  "nested_law_max_ppm": 0.09583866944495867
+}

@@ -1,0 +1,12 @@
+{
+  "host": 830,
+  "kic": 5358624,
+  "scenario": "conditional_baseline_mean_only",
+  "chain": "5358624_direct_conditional_baseline_mean_only.npz",
+  "rhat": 1.07299206089845,
+  "ess": 112.03182091251546,
+  "fine_ess": 0.9597854887342713,
+  "fine_shift": 0.014706408690135994,
+  "passed": false,
+  "ratio_check_spread": 7.844391802791506e-11
+}

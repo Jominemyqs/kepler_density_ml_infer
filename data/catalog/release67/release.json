@@ -1,0 +1,61 @@
+{
+  "archive": "drive-download-20261204T215443Z-1-001.zip",
+  "archive_sha256": "47ed32175a2997e74de0e0f096caa07ae22b18f2a8cd5b080828daf016943c3c",
+  "previous_sha256": "cee01293637e8e378314621c6ad49e317b0fe8c92581ac9492da8e46adbc6d0c",
+  "members": {
+    "\u5355\u72ec\u5206\u6790\u7684\u4e24\u4e2a\u76ee\u6807/KOI-7430.01_check.png": "2f6f2dab174a3f7c4b6b6a1922c9b18235c73e5214e477cefedef6188c4f869b",
+    "ML\u8981\u7528\u7684\u6570\u636e/README.md": "52c52b04a663316948845811fbe33bf70cdc3e894ecbace39ccf5d1e430ad68d",
+    "\u661f\u9707\u5b66\u57fa\u51c6\u76ee\u6807/README.md": "22688dd2f6fce0a03c60c8db03f14bd23ac5cd57323ee69b569b9b1d176fc98e",
+    "\u5355\u72ec\u5206\u6790\u7684\u4e24\u4e2a\u76ee\u6807/README.md": "60546ca3ad7521651c6899d2ed4063db88340c9d8dac284171b3c2dc0d04be8a",
+    "\u5355\u72ec\u5206\u6790\u7684\u4e24\u4e2a\u76ee\u6807/KOI-2925.01_check.png": "5af8c03087e7443de9625a814a59540dbe749dc763e09ff685202b848df3bc1c",
+    "\u661f\u9707\u5b66\u57fa\u51c6\u76ee\u6807/Berger2023_GaiaDR3_69KOI.csv": "e01e6564d0cf441984ed174feb665e32dbb8beb046f562f34503206bf718960c",
+    "ML\u8981\u7528\u7684\u6570\u636e/detrend.py": "595716fdcae369a97ced893ddb46b2adc05843ef81c01c6fc5b93a1535fdf0ea",
+    "\u5355\u72ec\u5206\u6790\u7684\u4e24\u4e2a\u76ee\u6807/Kepler_2KOI_separate_segments.fits": "02559c917c32176951fe724852df2109e9a2926bf9abff36d7b38664b6ae2708",
+    "\u661f\u9707\u5b66\u57fa\u51c6\u76ee\u6807/Kepler_4KOI_asteroseismic_segments.fits": "f6bdf1dfb8fa108e01be4530c835c8128de446458125291ff6dc8a7f4ced0237",
+    "ML\u8981\u7528\u7684\u6570\u636e/Kepler_67KOI_transit_segments.fits": "4f6ce80cf34b0dabc05ec0cabc587e2e90760421dfbe7bd3b41b348fa3bd294e"
+  },
+  "gaia_rows": 69,
+  "gaia_iso_rho_available": 63,
+  "seismic": [
+    "K00001.01",
+    "K00005.01",
+    "K00097.01",
+    "K00098.01"
+  ],
+  "primary": 67,
+  "hosts": 58,
+  "reserved": [
+    "K02925.01",
+    "K07430.01"
+  ],
+  "outside": {
+    "log10rhostar[kg/m^3]_outside": 14,
+    "b_outside": 21,
+    "Rp/R*_outside": 29
+  },
+  "any_outside": 42,
+  "hosts_outside": 34,
+  "differences": [
+    {
+      "hdu": "TARGETS",
+      "column": "CADENCE_RULE",
+      "identical": false,
+      "previous": "(absent)",
+      "current": "fisher"
+    },
+    {
+      "hdu": "TARGETS",
+      "column": "SNR_LC",
+      "identical": false,
+      "previous": "(absent)",
+      "current": "3471.216650864709"
+    },
+    {
+      "hdu": "TARGETS",
+      "column": "SNR_SC",
+      "identical": false,
+      "previous": "(absent)",
+      "current": "2309.1461780735804"
+    }
+  ]
+}

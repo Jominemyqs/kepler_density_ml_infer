@@ -1,0 +1,22 @@
+{
+  "host": 183,
+  "kic": 9651668,
+  "chain": "9651668_source",
+  "rhat": 1.0037491482578023,
+  "ess": 1555.3479858112075,
+  "base_ok": true,
+  "formal_ppm": 1071.8231205828488,
+  "supported": 46,
+  "held": 46,
+  "fit_quarters": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "held_quarters": [
+    8,
+    13
+  ],
+  "noise_ok": true
+}

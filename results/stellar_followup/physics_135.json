@@ -1,0 +1,19 @@
+{
+  "NEA_PERIOD": 3.024092505,
+  "NEA_T0_BKJD": 132.4168573,
+  "NEA_DURATION_HR": 2.8021,
+  "NEA_ROR": 0.081878,
+  "NEA_IMPACT": 0.424,
+  "ECOSW": -0.04691,
+  "ECOSW_ELO": 0.0334,
+  "ECOSW_EUP": 0.04427,
+  "ESINW": 0.00148,
+  "ESINW_ELO": 0.05497,
+  "ESINW_EUP": 0.05046,
+  "kic": 9818381,
+  "ld": [
+    0.381,
+    0.2799
+  ],
+  "ecc_source": "Shabram2016"
+}

@@ -1,0 +1,6 @@
+# Development decision before scoring 188 or 850
+
+Retain M0 as the primary forecasting model for confirmation. Evaluate all three frozen models on both new hosts, including any failures, without changing hyperpriors, windows or thresholds. A gain for an alternative on confirmation is reported as a paired contrast.
+
+Only 830 shows a clearly resolved conditional gain from M2 and simultaneous resolution of its prespecified residual failure (raw upper tail .009 to .085). On 183, M1/M2 minus M0 is .04 nat, paired chain-group MCSE .43, with a persistent folded upper tail below .002. On 7259 the early block lacks a usable lag statistic; its initial M1/M2 importance bridges also collapse. The independent component refits already launched on this development host will be included as a sensitivity analysis. Its missing noise diagnostic cannot be recovered by a different physical proposal. Even an improved fit on this host cannot provide a second fully supported replication. The synthetic matched 68% counts under M0/M1/M2 are 67/67/68 of 96 using 830 times and 75/73/75 of 96 using 7259 times. They do not establish reliable density calibration on real stars. Fresh training-only M0 physical proposals have been prepared; no fresh held-out score or alternative posterior has been computed at decision time.
+

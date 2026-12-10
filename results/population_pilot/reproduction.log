@@ -1,0 +1,9 @@
+test_embargo_and_no_test_flux_in_training (test_population_pilot.PopulationTests.test_embargo_and_no_test_flux_in_training) ... ok
+test_manifest_and_splits (test_population_pilot.PopulationTests.test_manifest_and_splits) ... ok
+test_orbit_measures_and_exposure (test_population_pilot.PopulationTests.test_orbit_measures_and_exposure) ... ok
+test_shared_star_and_chord (test_population_pilot.PopulationTests.test_shared_star_and_chord) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.109s
+
+OK

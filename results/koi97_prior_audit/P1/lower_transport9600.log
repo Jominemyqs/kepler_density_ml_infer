@@ -1,0 +1,5 @@
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_expanded.py:45: RuntimeWarning: invalid value encountered in sqrt
+  g = (1 + k) / np.sqrt(1 - e2)
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_expanded.py:53: RuntimeWarning: invalid value encountered in power
+  * (1 - e2) ** 1.5
+lower_transport9600 1.014 605

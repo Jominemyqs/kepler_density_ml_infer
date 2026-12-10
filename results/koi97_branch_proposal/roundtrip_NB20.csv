@@ -1,0 +1,5 @@
+case,arch,anchor,half,n,open_support,finite_roundtrip,above_1e_5,max_relative
+NB20,MDN,legacy,0,1024,1024,1024,0,6.481788290391972e-13
+NB20,MDN,legacy,1,1024,1024,1024,0,6.087611852587602e-13
+NB20,NSF,legacy,0,1024,1024,1024,0,5.56767898457463e-13
+NB20,NSF,legacy,1,1024,1024,1024,0,5.574777089780954e-13

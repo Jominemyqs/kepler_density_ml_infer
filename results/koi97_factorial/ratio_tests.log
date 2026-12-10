@@ -1,0 +1,9 @@
+test_common_snr_without_changing_target (test_koi97_factorial.FactorialTests.test_common_snr_without_changing_target) ... ok
+test_ratio_against_native_numerical_jacobian (test_koi97_factorial.FactorialTests.test_ratio_against_native_numerical_jacobian) ... ok
+test_support_and_constant_logits (test_koi97_factorial.FactorialTests.test_support_and_constant_logits) ... ok
+test_target_volume_in_both_measures (test_koi97_factorial.FactorialTests.test_target_volume_in_both_measures) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.101s
+
+OK

@@ -1,0 +1,93 @@
+{
+  "seed": 20612047,
+  "cases": [
+    "real",
+    "lower1a",
+    "upper1a",
+    "lower1b",
+    "upper1b",
+    "lower2a",
+    "upper2a",
+    "lower2b",
+    "upper2b",
+    "lower3a",
+    "upper3a",
+    "lower3b",
+    "upper3b",
+    "lower4a",
+    "upper4a",
+    "lower4b",
+    "upper4b",
+    "lower5a",
+    "upper5a",
+    "lower5b",
+    "upper5b",
+    "lower6a",
+    "upper6a",
+    "lower6b",
+    "upper6b"
+  ],
+  "old": [
+    2.1,
+    3.4
+  ],
+  "medium": [
+    1.8,
+    3.7
+  ],
+  "wide": [
+    1.5,
+    4.0
+  ],
+  "apparent_box": [
+    1.4,
+    4.1
+  ],
+  "bands": [
+    [
+      -0.09,
+      -0.045
+    ],
+    [
+      -0.045,
+      -0.015
+    ],
+    [
+      -0.015,
+      0.015
+    ],
+    [
+      0.015,
+      0.055
+    ],
+    [
+      0.055,
+      0.11
+    ],
+    [
+      0.11,
+      0.22
+    ]
+  ],
+  "seeds": [
+    17291,
+    52093,
+    78103
+  ],
+  "checkpoints": {
+    "R1_MDN_1_corrected_17291.pt": "9b9da4ea3ca8163bcc6ebffba8dd09366b66cc90aa28ced06fd13b7975258752",
+    "R1_MDN_1_corrected_52093.pt": "26ed8fdeb0053f037761a5948efd9a582f7d15131f7983ab33896c7c32c1c3f2",
+    "R1_MDN_1_corrected_78103.pt": "5c99f29a91d8ee11172d4a1cca788bf286fc49d94c8774bc8604db1de03629e0",
+    "R1_MDN_1_original_17291.pt": "b2259b7b4b2cb7fb83a7e5473a631ee000164273f9200e2b11515cbd363089d8",
+    "R1_MDN_1_original_52093.pt": "521a1f170bc56e89166dd4f8f1f21a5a36b27cb10fc0b0025e1e9cb0782c4da7",
+    "R1_MDN_1_original_78103.pt": "eb9158d37dd5887bcc9dcda3c18a0605612c1b33816625ba6a900e2d39d9099e",
+    "R1_NSF_1_corrected_17291.pt": "48b08f59f0e660d8111a64cdb4c044fe22bc1666ee122ee63f08ea5c02b85e30",
+    "R1_NSF_1_corrected_52093.pt": "d0aa9095cd5b9e4a7d11da7fa0bbcb5a973363459eab46cdb956e3579d6cebe4",
+    "R1_NSF_1_corrected_78103.pt": "4bf82475956a711c437f4c17b4f4432b859ccb218b48e7a938bc4ec971e8de68",
+    "R1_NSF_1_original_17291.pt": "616517701370eb44c01c2f11dd9b73c13341ebfe11499b5fd1124162e88c0663",
+    "R1_NSF_1_original_52093.pt": "aa6bd5ae256ef8aaade954f8a6ef5f989df9f2d9efe34b52be4d1d06a864c9ac",
+    "R1_NSF_1_original_78103.pt": "c02905970830bfee074036772e306011bda0c6e74de657c7aa6f242d5b8b9488"
+  },
+  "rule": "first prior draw in each signed true apparent-log-density band, inward positive; two independent draws per side and band; no selection on MCMC or network error",
+  "diagnostic": "9D whitened SW against nested old-prior MCMC; report split-chain noise, seed spread and density median displacement. No universal error cutoff assumed."
+}

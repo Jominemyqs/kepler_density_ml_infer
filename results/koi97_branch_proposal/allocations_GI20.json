@@ -1,0 +1,13 @@
+{
+  "legacy": {
+    "legacy": 1.0
+  },
+  "winner": {
+    "bounded": 1.0
+  },
+  "mixture": {
+    "bounded": 0.4375,
+    "side_G": 0.4375,
+    "legacy": 0.125
+  }
+}

@@ -1,0 +1,8 @@
+GB21_delayed3200 1.5610651425715194 30.625020365040044
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_expanded.py:45: RuntimeWarning: invalid value encountered in sqrt
+  g = (1 + k) / np.sqrt(1 - e2)
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_expanded.py:53: RuntimeWarning: invalid value encountered in power
+  * (1 - e2) ** 1.5
+GB21_transport4800 1.0951 78
+GB21_transport9600 1.2416 82
+reference GB21 1103.11

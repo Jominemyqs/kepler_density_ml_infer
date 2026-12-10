@@ -1,0 +1,19 @@
+{
+  "NEA_PERIOD": 1.855557556,
+  "NEA_T0_BKJD": 137.181028,
+  "NEA_DURATION_HR": 2.35672,
+  "NEA_ROR": 0.097147,
+  "NEA_IMPACT": 0.554,
+  "ECOSW": 0.002,
+  "ECOSW_ELO": 0.011,
+  "ECOSW_EUP": 0.011,
+  "ESINW": -0.217,
+  "ESINW_ELO": 0.103,
+  "ESINW_EUP": 0.109,
+  "kic": 9410930,
+  "ld": [
+    0.3928,
+    0.2676
+  ],
+  "ecc_source": "Coughlin2012_CLM_ecc"
+}

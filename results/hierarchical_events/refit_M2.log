@@ -1,0 +1,3 @@
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/.venv/lib/python3.12/site-packages/emcee/autocorr.py:38: RuntimeWarning: invalid value encountered in divide
+  acf /= acf[0]
+7259_M2_h25 2.606960800700486 38.755367279845935

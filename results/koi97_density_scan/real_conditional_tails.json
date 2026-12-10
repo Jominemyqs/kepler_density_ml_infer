@@ -1,0 +1,24 @@
+{
+  "source": "real_wide1600",
+  "outer_draws": 128,
+  "nodes_per_piece": 6,
+  "verification_nodes": 12,
+  "lower": 3.3261511764297925e-58,
+  "lower_chain_means": [
+    1.330460470571917e-57,
+    3.0703880784822877e-74,
+    4.740940249172256e-77,
+    6.643837936401765e-86
+  ],
+  "lower_chain_se": 3.3261511764297925e-58,
+  "lower_max_quadrature_difference": 1.18643869649274e-71,
+  "upper": 0.0,
+  "upper_chain_means": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "upper_chain_se": 0.0,
+  "upper_max_quadrature_difference": 0.0
+}

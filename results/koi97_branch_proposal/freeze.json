@@ -1,0 +1,39 @@
+{
+  "development": "GI01 only",
+  "blocks": [
+    20,
+    21
+  ],
+  "cases": [
+    "NI20",
+    "NB20",
+    "GI20",
+    "GB20",
+    "NI21",
+    "NB21",
+    "GI21",
+    "GB21"
+  ],
+  "simulator": "factorial.block(20/21), untouched RNG indices; low and high boundary plus interior controls; same P2 and R1",
+  "networks": "two frozen original 8160 training dataset 1 seed 17291 checkpoints",
+  "allocation": "1/8 legacy + 7/8 uniform over best detectable candidate per side within 12.5 exact-native log target scan units of best",
+  "ablation": [
+    "legacy",
+    "winner",
+    "mixture"
+  ],
+  "proposal_draws": 2048,
+  "reference": "independent seeds with archived reference protocol, 4 chains, Rhat<=1.01 min ESS>=400; proposal outcome is not used",
+  "gate": "old 9D SW floor+.2 and rho,b medians <=.30 halfwidths; stable ESS>=100, halves ESS>=30, max half w<=.10, raw GPD k<.7, zero undefined q; pooled+both halves pass joint gate and pooled grazing mass within .10 of MCMC",
+  "decision": "Require both architectures on all qualified fresh cases and no missing reference for advancement; small two-block study can only qualify a larger blind study.",
+  "sha256": {
+    "koi97_branch_proposal.py": "403f50fb1ac7ec4e66bdab6ba93062d0026f38e2ec3eb1bdef3cbeadcc051bd9",
+    "koi97_expanded.py": "f85c16811047c6be28171dec835f5605d942ca2f56a484bf25bcd941e183f9b0",
+    "koi97_factorial_reference.py": "e0212cb1da685431b5ab5b5ab7e738fdae78e633a5d1e783b3ed2dc627eb4f61",
+    "koi97_branch_roundtrip.py": "ebed33c76c95f2d5cfe076bc4b5732955f51d16bc11d2e7161a17b7478280a7e",
+    "koi97_factorial_importance.py": "eda689489485bcd5ba5bdda3117dd49dbbaabc4dcb231119d812b0106d066259",
+    "koi97_factorial.py": "ccb9a0472c764af22f7828dbca410fc3dcfebe53392816bd0bf31d31aa1db798",
+    "R1_MDN_1_t1_8160_17291.pt": "f155cb54b12a1fbce2e940898658aca9c814022ab0008cf3bb5f0ef4e425c1bd",
+    "R1_NSF_1_t1_8160_17291.pt": "6d293f1f5f467c99247c2373136e2eb7d8a61bc0c8e2c09a77343d3d75d3ab18"
+  }
+}

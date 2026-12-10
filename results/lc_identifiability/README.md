@@ -1,0 +1,18 @@
+# LC identifiability experiment
+
+The host is the unit of selection. The geometry flag labels information expected under a circular reference template. The scientific release gate is separate. Use the three-row validation.csv for the prospective denominator and models.csv for individual fits, including failures.
+
+| File | Contents |
+|---|---|
+| protocol.md, freeze.sha256 | Immutable host selection, observability, likelihood and assessment settings. The freeze covers the primary evaluator and original population selection file. |
+| development_events.csv, fresh_events.csv, host_design.csv | All retained events with exposure centers inside the design window, actual formal errors incorporated in local information, depths/geometry/spacing/coverage. Time gaps and spacing are minutes. Duration/impact efficiencies are unitless Fisher information ratios. Ingress and egress are covered fractions. The information parameters for depth dispersion and correlation time are natural logarithms. |
+| candidates.csv, selection.csv, design.csv, config/, observations/ | Eligible shortlist, selection flags, actual chronological block sizes, fixed physics and row-indexed photometry. The “selected” field in candidates.csv is inherited previous-cohort membership; “chosen” is this iteration's assignment. The selected field in selection.csv is current assignment. |
+| same_star_coadds.csv | Matched finite-exposure control on 97, using identical SC rows on both sides. No synthetic flux or observed residual enters these efficiencies. |
+| synthetic.csv, quadrature.csv, synthetic_summary.csv, synthetic_paired.csv | Physical truth, posterior quantiles and interval inclusion for each known-truth experiment, quadrature and paired coverage checks. Different generators reuse paired physical and noise variates. |
+| red_noise_stress.csv, red_noise_summary.csv | Supplementary equal-variance exponential and independent added noise. Identical case numbers refer to the same matched clean-baseline simulation. |
+| chains/, models.csv, event_scores.csv | Original, fit-only rescue and pooled-model chain arrays and metadata. Official model row points to the final chain; an _init file is proposal training only. NPZ x is native coordinates and physical is density in kg/m³, q1,q2, primary flux fraction, b, r, h, k, epoch shift in seconds, relative event-depth SD. Chain and draw are the first two axes. M0/source uses Shabram for all new cases. The M1 run is labeled pooled and uses the same source orbit, including the same physical prior. |
+| parameter_mixing.csv, chain_geometry.csv, physical_diagnostics.csv | Per-coordinate rank/folded split Rhat, min ESS and between-chain variation, grazing occupancy and transitions, parameter intervals and correlations where computable. OOT-to-prior SD ratios apply to held-out event coefficients, conditional on a flat OOT continuum. |
+| validation.csv, external.csv | Host-level scientific gates and orbital sensitivity; external reference screening and uncertainty-convolved scoring. Computation, supported time design and predictive adequacy must be read separately. Upper tails, not marginal flux coverage, appear in the real-data PPC fields. Scores from failed computations have no scientific interpretation. |
+| *.png, jobs.csv, tests.log | Figures, process bookkeeping and test results. |
+
+From the repository root run `sh scripts/run_lc_identifiability.sh`. Prior population configuration, compiled `results/koi98_full_window/window_stats.so`, the 67-KOI collaborator ZIP and the existing Python environment are prerequisites. The original Stage B manifest and frozen protocol are checked before use.

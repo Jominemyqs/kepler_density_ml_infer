@@ -1,0 +1,9 @@
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/stageb_duration.py:19: RuntimeWarning: invalid value encountered in sqrt
+  g2=(1+k2)/np.sqrt(1-h2*h2-k2*k2)
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/stageb_duration.py:21: RuntimeWarning: divide by zero encountered in log10
+  return x[...,0]+1.5*np.log10((1+np.exp(x[...,4]))**2*(1-c1*c1))+3*np.log10(g2/g1)-3*np.log10(1+np.exp(x[...,9]))
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/stageb_duration.py:18: RuntimeWarning: invalid value encountered in sqrt
+  g1=(1+k1)/np.sqrt(1-h1*h1-k1*k1)
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/.venv/lib/python3.12/site-packages/emcee/autocorr.py:38: RuntimeWarning: invalid value encountered in divide
+  acf /= acf[0]
+duration_11086270_1 1.0488547311718301 133.05769961842068

@@ -1,0 +1,30 @@
+{
+  "source": "ML\u8981\u7528\u7684\u6570\u636e/Kepler_67KOI_transit_segments.fits",
+  "sha256": "4f6ce80cf34b0dabc05ec0cabc587e2e90760421dfbe7bd3b41b348fa3bd294e",
+  "kic": 11446443,
+  "n_points": 226915,
+  "n_events": 417,
+  "quarters": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    17
+  ],
+  "holdout": "last chronological third of distinct observed quarters (rounded up)",
+  "rv_kept": {
+    "HIRES": 17,
+    "SOPHIE": 10
+  },
+  "rv_mask_days": 0.065
+}

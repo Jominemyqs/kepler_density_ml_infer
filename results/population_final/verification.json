@@ -1,0 +1,30 @@
+{
+  "hosts": 58,
+  "kois": 67,
+  "blind_hosts": 7,
+  "blind_kois": 8,
+  "selected_models": 14,
+  "job_failures": [],
+  "released": [
+    11502867
+  ],
+  "frozen": {
+    "results/population_final/blind_protocol.md": "c61ceeddde57d0b0cd9c7a1bc2900ccefb4461e8263323d80f71d75257e0efdd",
+    "scripts/stageb_blind.py": "715cc8cb67b564a5b6a93cd1e347dd48dd1c4cb6e4accbf259d5bc2e1a6f37f2",
+    "scripts/stageb_blind_score.py": "9ac4dbde5e4268c7513ff235568bcda59a2e1577b368728594012dabaed9e3aa",
+    "scripts/stageb_sampler.py": "d3a6c52e77c48598cd96ff51e323d92be2be7688f93df775f0e5c9eff4551a6d",
+    "scripts/stageb_windows.py": "80693835134ee443215f3fcbaab0cffd9b0ee08d0132d467ad1f29838c668475"
+  },
+  "archived_manifest_sha256": "cb52a4552bdc94f04cb02cf7bce4f2f3afe0d0dc0a0266a15553eb3626576361",
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "astropy": "8.0.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "emcee": "3.1.6",
+    "batman-package": "2.5.3"
+  }
+}

@@ -1,0 +1,9 @@
+kic,host,mode,eligible,cautions,qualified
+5358624,830,source,False,nearby Gaia DR2 neighbor or no inventory,False
+5358624,830,circular,False,nearby Gaia DR2 neighbor or no inventory,False
+9651668,183,source,False,known multiplicity/aperture caution,False
+9651668,183,circular,False,known multiplicity/aperture caution,False
+9944201,7259,source,False,no usable DR3 interval|astrometry insufficient,False
+9944201,7259,circular,False,no usable DR3 interval|astrometry insufficient,False
+11359879,128,source,False,known multiplicity/aperture caution,True
+11359879,128,circular,False,known multiplicity/aperture caution,True

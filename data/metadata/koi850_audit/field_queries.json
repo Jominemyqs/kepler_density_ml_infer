@@ -1,0 +1,14 @@
+[
+  {
+    "name": "exofop.json",
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=138430864&json",
+    "sha256": "fbe85e231513a37b8a3dbabf46adf52c0f9caa66051f005d806fcf933ba5ab31",
+    "utc": "2026-12-08T06:23:22.240039+00:00"
+  },
+  {
+    "name": "followup.zip",
+    "url": "https://exofop.ipac.caltech.edu/tess/download_files_zip.php?id=138430864",
+    "sha256": "6101f7a84dd5fb3d149645de21d77440ba710b99e9496c8a9eaec8b95c0361c3",
+    "utc": "2026-12-08T06:23:24.395897+00:00"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "p_search_max": 0.5889675372223578,
+  "search": {
+    "n_at_peak": 26,
+    "phase": 0.4525,
+    "depth_ppm": 99.3392909459613,
+    "se_ppm": 42.81115780473017,
+    "at_half_depth_ppm": 31.497390061890062,
+    "at_half_se_ppm": 43.63931429156256
+  },
+  "repeat": {
+    "n_at_peak": 10,
+    "phase": 0.4525,
+    "depth_ppm": -17.23131556318543,
+    "se_ppm": 66.29586060983762,
+    "at_half_depth_ppm": -43.33295614038186,
+    "at_half_se_ppm": 83.21047493873172
+  },
+  "all": {
+    "n_at_peak": 36,
+    "phase": 0.4525,
+    "depth_ppm": 66.43290444994742,
+    "se_ppm": 36.64364137326308,
+    "at_half_depth_ppm": 12.073046010730202,
+    "at_half_se_ppm": 38.449305887535346
+  },
+  "timing_candidate": false
+}

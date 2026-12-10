@@ -1,0 +1,67 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T06:18:03 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T06:18:03	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F171%2F23%2Ftable3&-out.all=&-out.max=500&ID=kic6291653&-out=%2A%2A	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_51710023
+#Name: J/AJ/171/23
+#Title: Gaia-Kepler-TESS host stellar properties catalog (Berger+, 2026)
+#INFO	ivoid=ivo://cds.vizier/j/aj/171/23	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/171/23	    IVOID of underlying data collection
+#INFO	creator=Berger T.A.	    First author or institution
+#INFO	cites=bibcode:2026AJ....171...23B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/171/23	    Dataset landing page
+#INFO	publication_date=2026-10-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_171_23_table3:
+#Name: J/AJ/171/23/table3
+#Title: Gaia-Kepler-TESS-Host stellar output parameters
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	NEA	(A3)	Link to NASA Exoplanet Archive	[ucd=meta.ref.url]
+#Column	ID	(A13)	Star identifier; kic=Kepler (KIC, V/133), epic=K2 (EPIC, IV/34), tic=TESS (TIC, IV/39)	[ucd=meta.id;meta.main]
+#Column	Teff	(I5)	[2822/21755] Effective temperature	[ucd=phys.temperature.effective]
+#Column	E_Teff	(I4)	[7/4101] Upper uncertainty in Teff	[ucd=stat.error;stat.max;phys.temperature.effective]
+#Column	e_Teff	(I4)	[8/2552] Lower uncertainty in Teff	[ucd=stat.error;stat.min;phys.temperature.effective]
+#Column	logg	(F6.3)	[0.02/5.22] Log surface gravity	[ucd=phys.gravity]
+#Column	E_logg	(F6.3)	[0.003/0.46] Upper uncertainty in logg	[ucd=stat.error;stat.max;phys.gravity]
+#Column	e_logg	(F6.3)	[0.002/0.51] Lower uncertainty in logg	[ucd=stat.error;stat.min;phys.gravity]
+#Column	[Fe/H]	(F6.3)	[-2.44/0.43] Metallicity	[ucd=phys.abund.Z]
+#Column	E_[Fe/H]	(F6.3)	[0/0.55] Upper uncertainty in [Fe/H]	[ucd=stat.error;stat.max;phys.abund.Fe]
+#Column	e_[Fe/H]	(F6.3)	[0/0.39] Lower uncertainty in [Fe/H]	[ucd=stat.error;stat.min;phys.abund.Fe]
+#Column	M*	(E10.3)	[0.1/5] Stellar mass	[ucd=phys.mass]
+#Column	E_M*	(E10.3)	[1.15e-5/1.77] Upper uncertainty in M*	[ucd=stat.error;stat.max;phys.mass]
+#Column	e_M*	(E10.3)	[1.15e-5/0.63] Lower uncertainty in M*	[ucd=stat.error;stat.min;phys.mass]
+#Column	R*	(E10.3)	[0.12/163.34] Stellar radius	[ucd=phys.size.radius]
+#Column	E_R*	(E10.3)	[4.9e-4/18.22] Upper uncertainty in R*	[ucd=stat.error;stat.max;phys.size.radius]
+#Column	e_R*	(E10.3)	[5.2e-4/10.66] Lower uncertainty in R*	[ucd=stat.error;stat.min;phys.size.radius]
+#Column	rho*	(E9.2)	[2.36e-7/46.96] Stellar density relative to the Sun	[ucd=phys.density]
+#Column	E_rho*	(E9.2)	[6.46e-8/11.47] Upper uncertainty in rho*	[ucd=stat.error;stat.max;phys.density]
+#Column	e_rho*	(E9.2)	[5.42e-8/12.81] Lower uncertainty in rho*	[ucd=stat.error;stat.min;phys.density]
+#Column	L*	(E9.2)	[9.5e-4/2505] Stellar luminosity	[ucd=phys.luminosity]
+#Column	E_L*	(E9.2)	[1.73e-5/327.3] Upper uncertainty in L*	[ucd=stat.error;stat.max;phys.luminosity]
+#Column	e_L*	(E9.2)	[6.8e-6/266.4] Lower uncertainty in L*	[ucd=stat.error;stat.min;phys.luminosity]
+#Column	f_Age	(A5)	Flag on Age; True=uninformative age (1)	[ucd=meta.code;time.age]
+#Column	Age	(F7.4)	[0.001/26.84] Age	[ucd=time.age]
+#Column	E_Age	(F7.4)	[0/13.58] Upper uncertainty in Age	[ucd=stat.error;stat.max;time.age]
+#Column	e_Age	(F7.4)	[0/15.25] Lower uncertainty in Age	[ucd=stat.error;stat.min;time.age]
+#Column	Dist	(F8.3)	[6.83/8343.91] Distance	[ucd=pos.distance]
+#Column	E_Dist	(F8.3)	[0.11/1685.23] Upper uncertainty in Dist	[ucd=stat.error;stat.max;pos.distance]
+#Column	e_Dist	(F8.3)	[0.01/1345.7] Lower uncertainty in Dist	[ucd=stat.error;stat.min;pos.distance]
+#Column	AV	(F6.3)	[0/3.67] V band extinction	[ucd=phys.absorption]
+#Column	Npl	(I3)	Number of planets for this host star (link to Table 5)	[ucd=meta.number]
+recno	NEA	ID	Teff	E_Teff	e_Teff	logg	E_logg	e_logg	[Fe/H]	E_[Fe/H]	e_[Fe/H]	M*	E_M*	e_M*	R*	E_R*	e_R*	rho*	E_rho*	e_rho*	L*	E_L*	e_L*	f_Age	Age	E_Age	e_Age	Dist	E_Dist	e_Dist	AV	Npl
+ 	 	 	K	K	K	[cm/s2]	[cm/s2]	[cm/s2]	[-]	[-]	[-]	Msun	Msun	Msun	Rsun	Rsun	Rsun	Sun	Sun	Sun	Lsun	Lsun	Lsun	 	Gyr	Gyr	Gyr	pc	pc	pc	mag	
+--------	---	-------------	-----	----	----	------	------	------	------	------	------	----------	----------	----------	----------	----------	----------	---------	---------	---------	---------	---------	---------	-----	-------	-------	-------	--------	--------	--------	------	---
+    2027	NEA	kic6291653   	 5276	 119	 139	 4.463	 0.063	 0.082	 0.126	 0.128	 0.139	 8.752e-01	 5.444e-02	 7.730e-02	 8.992e-01	 5.293e-02	 3.931e-02	 1.17e+00	 2.38e-01	 2.53e-01	 5.73e-01	 3.27e-02	 3.10e-02	False	 9.5360	 9.3120	 6.8130	 954.513	  25.842	  25.107	 0.102	  1
+

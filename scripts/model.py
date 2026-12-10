@@ -14,8 +14,8 @@ def scaled_axis(logrho, period):
 
 
 class Simulator:
-    def __init__(self):
-        d = np.load(ROOT / "data/processed/folded.npz")
+    def __init__(self, folded=ROOT / "data/processed/folded.npz"):
+        d = np.load(folded)
         self.grid = d["grid"]
         self.weights = d["weights"]
         self.error = d["error"]
@@ -37,8 +37,8 @@ class Simulator:
         self.model = batman.TransitModel(
             p,
             self.grid.ravel(),
-            supersample_factor=17,
-            exp_time=float(d["cadence"]) * 16 / 17,
+            supersample_factor=int(d.get("subsamples", 17)),
+            exp_time=float(d["cadence"]) * (1 - 1 / int(d.get("subsamples", 17))),
         )
 
     def curve(self, theta):

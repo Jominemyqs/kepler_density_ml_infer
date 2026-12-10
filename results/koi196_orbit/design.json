@@ -1,0 +1,14 @@
+{
+  "kic": 9410930,
+  "member": "ML\u8981\u7528\u7684\u6570\u636e/Kepler_67KOI_transit_segments.fits",
+  "sha256": "4f6ce80cf34b0dabc05ec0cabc587e2e90760421dfbe7bd3b41b348fa3bd294e",
+  "quarter_counts": {
+    "4": 42,
+    "5": 47,
+    "6": 47,
+    "7": 15
+  },
+  "n": 104238,
+  "events": 151,
+  "rv_kept": 12
+}

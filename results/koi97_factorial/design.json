@@ -1,0 +1,46 @@
+{
+  "target": "KOI-97.01",
+  "observation": "P2 safe R1 \u00b10.34 d, 98 SC events, three-start winner",
+  "transform": "joint (q2 first plus event dispersion CDF) for all budget comparisons",
+  "train_prefix": "Reuse both independent archived 2048 sets; independent 6112 continuations. Each budget is nested within realization.",
+  "budgets": [
+    2048,
+    4096,
+    8160
+  ],
+  "optimizer_seeds": [
+    17291,
+    52093
+  ],
+  "validation": "shared archived 192; existing early stopping, architecture variant 1",
+  "blind": 384,
+  "seeds": {
+    "extra1": 342811,
+    "extra2": 342812,
+    "blind": 342813,
+    "blocks": 342814
+  },
+  "blocks": 16,
+  "references": [
+    "NI00",
+    "NB00",
+    "GI00",
+    "GB00",
+    "NI01",
+    "NB01",
+    "GI01",
+    "GB01"
+  ],
+  "sides": "even blocks low, odd high",
+  "geometry": "NI/NB b uniform [.25,.72]; GI/GB b=1-alpha*r, alpha uniform [.55,.90]; radius solves common SNR",
+  "densities": "interior U(2.45,3.05); boundary distance U(.005,.035) dex to low/high bound",
+  "matching": "shared eclipse residuals, epoch, q1,q2,s_d and sampling. Common SNR chosen log-uniform in overlapping achievable noiseless formal-cadence matched-filter SNR ranges. Independent noise.",
+  "gate": "reference max rank split Rhat <= 1.01 and min integrated-time ESS >= 400; NPE 9D whitened SW <= split floor+.20, abs rho,b median shifts <= .30 reference 68% halfwidth",
+  "is_screen": "raw weights; each half ESS>=30 and max weight<=.10; full ESS>=100, raw GPD k<.7, no unresolved numerical ratios; both half estimates must reproduce reference gate to call allocation correctable",
+  "overlap": "event defined by exact native log posterior above MCMC median; zero hits indicative of finite-budget undercoverage. Also fraction of reference pilot log-ratios above maximum proposal ratio",
+  "flag": "observation-only fit b+r>=.98 OR 256-draw exact-weight ESS<20 OR max weight>.20; assess on first realization/first seed 8160 for both models",
+  "UQ": "equal-tail 50/68/90/95%; rank of truth joint log q physical relative to draws and joint Mahalanobis rank on independent draws; Wilson per model; paired bootstrap over observations/blocks",
+  "decision": "No deployment for any stratum without passing all matched primary configurations on both test blocks, explaining support errors and adequate unconditional calibration. Two references/cell are exploratory.",
+  "importance": "six old observations, archived train1 optimizer17291, both architectures base and joint; 2048 new draws in two independent batches; reference only if separately qualified",
+  "references_protocol": "four chains; exact delayed acceptance 2400/3200 steps, then discarded pilots for exact transport at 4800 and 9600 as needed. Exclude unconverged cases."
+}

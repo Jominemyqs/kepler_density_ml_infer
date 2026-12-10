@@ -1,0 +1,6 @@
+{
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/153/71/companions&-out.all&-out.max=4000",
+  "data_sha256": "cac37fc72905c8900110950fb0d19a42dffbdd1d75275e86b4df6cffefabb322",
+  "counts": 1903,
+  "used": "primary-host rows of Table 9; no row gives no contrast limit"
+}

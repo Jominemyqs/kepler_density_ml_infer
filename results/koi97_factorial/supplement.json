@@ -1,0 +1,9 @@
+{
+  "reason": "Original two reference quartets have formal SNR 2848 and 3069. Supplemental test selected from realized design, before reviewing any fresh MCMC result.",
+  "rule": "On each boundary side, choose the unused block closest to the overall median formal SNR in log space.",
+  "blocks": [
+    6,
+    7
+  ],
+  "thresholds": "All original acceptance and scoring gates retained; report primary and supplemental separately."
+}

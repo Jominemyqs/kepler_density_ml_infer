@@ -1,0 +1,19 @@
+{
+  "host": 128,
+  "kic": 11359879,
+  "scenario": "conditional_baseline_mean_only",
+  "chain": "11359879_direct_conditional_baseline_mean_only.npz",
+  "rhat": 1.0016122444268079,
+  "ess": 2045.1605196164105,
+  "fine_ess": 0.9999120207943167,
+  "fine_shift": -0.00012500264181457824,
+  "passed": true,
+  "ratio_check_spread": 1.07775122160092e-10,
+  "rho025": 563.2660736065571,
+  "rho16": 648.2690646690319,
+  "rho50": 739.0336748656971,
+  "rho84": 855.2128042395508,
+  "rho975": 983.3407915711496,
+  "width_ratio": 1.0225568848914184,
+  "shift_halfwidth": 0.01735792137351515
+}

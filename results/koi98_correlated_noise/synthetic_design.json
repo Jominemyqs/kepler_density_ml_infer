@@ -1,0 +1,14 @@
+{
+  "seed": 981327,
+  "noise_seed": 689314,
+  "seconds": 259.5068300408311,
+  "events": [
+    32,
+    23,
+    19,
+    22
+  ],
+  "samples_per_kernel": 128,
+  "independent_prior_bank": 8192,
+  "local_prior": "archived native N0 draws convolved with 0.08 covariance-Cholesky Gaussian increments; enforce physical support. Independent log-uniform amplitude 18-110 ppm and scale 1-22 min."
+}

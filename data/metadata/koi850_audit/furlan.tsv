@@ -1,0 +1,182 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T06:09:16 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T06:09:16	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/153/71&KOI=850&-out.all&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_51530071
+#Name: J/AJ/153/71
+#Title: Kepler follow-up observation program. I. Imaging (Furlan+, 2017)
+#INFO	ivoid=ivo://cds.vizier/j/aj/153/71	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/153/71	    IVOID of underlying data collection
+#INFO	creator=Furlan E.	    First author or institution
+#INFO	cites=bibcode:2017AJ....153...71F	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/153/71	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51530071	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-09-04	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_AJ_153_71_table1:
+#Name: J/AJ/153/71/table1
+#Title: High-resolution imaging observations of KOI host stars
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Fac	(a12)	Facility telescope	[ucd=meta.id;instr.tel]
+#Column	Size	(F4.1)	Mirror size	[ucd=phys.size;instr.tel]
+#Column	Tel	(a6)	Telescope short code used in other tables (G1)	[ucd=meta.code;instr.setup]
+#Column	Inst	(a8)	Instrument used (G2)	[ucd=instr.setup]
+#Column	Band	(a17)	Bands/filters of the observations	[ucd=instr.bandpass]
+#Column	PSF	(F5.2)	? Typical width of the Point Spread Function (PSF)	[ucd=instr.det.psf]
+#Column	Nkoi	(I4)	Number of KOI host stars observed at each facility	[ucd=meta.number]
+#Column	Ref	(a31)	References where the data are published (1)	[ucd=meta.ref]
+recno	Fac	Size	Tel	Inst	Band	PSF	Nkoi	Ref
+ 	 	m	 	 	 	arcsec	 	
+--------	------------	----	------	--------	-----------------	-----	----	-------------------------------
+       1	Calar Alto  	 2.2	CAHA  	AstraLux	i',z'            	 0.21	 234	LB12,LB14
+       2	DCT         	 4.0	DCT   	DSSI    	692nm,880nm      	 0.04	  75	This work
+       3	Gemini North	 8.0	Gem   	DSSI    	562nm,692nm,880nm	 0.02	 158	H12,H14,E15,this work
+       4	HST         	 2.4	HST   	WFC3    	F555W,F775W      	 0.08	  34	G15,C15
+       5	Keck II     	10.0	Keck  	NIRC2   	J,H,K            	 0.05	 667	W15a,W15b,K16,B16,Z16,this work
+       6	LBT         	 8.0	LBT   	LMIRCam 	Ks               	     	  24	Unpublished
+       7	Lick        	 3.0	Lick  	IRCAL   	J,H              	 0.35	 324	This work
+       8	MMT         	 6.5	MMT   	ARIES   	J,Ks             	 0.15	 128	A12,A13,D14
+       9	Palomar     	 1.5	Pal1.5	Robo-AO 	i',LP600         	 0.15	3320	L14,B16,Z16
+      10	Palomar     	 5.0	Pal5  	PHARO   	J,H,K            	 0.12	 449	A12,W15a,W15b,this work
+      11	WIYN        	 3.5	WIYN  	DSSI    	562nm,692nm,880nm	 0.05	 681	H11,H14,this work
+
+#Table	J_AJ_153_71_table2:
+#Name: J/AJ/153/71/table2
+#Title: Summary of KOI host stars observed with high-resolution imaging techniques
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	KOI	(I4)	[1/7591] Kepler Object of Interest number of the star	[ucd=meta.id;meta.main]
+#Column	KIC	(I8)	[757450/12885212] Kepler Input Catalog identifier of the star	[ucd=meta.id]
+#Column	Nc	(I3)	Number of companions around the primary star (table8)	[ucd=meta.number]
+#Column	Nobs	(I3)	Number of observations (table3)	[ucd=meta.number]
+#Column	corr	(A4)	Indicates planet correction factors (tables 9 and 10)	[ucd=meta.ref.url]
+#Column	Ncp	(I1)	[0/6] Number of confirmed planets	[ucd=meta.number]
+#Column	Npc	(I1)	[0/4] Number of planet candidates	[ucd=meta.number]
+#Column	Nfp	(I1)	[0/5] Number of false positives	[ucd=meta.number]
+#Column	Rp	(F8.1)	[0/200346] Radius of the smallest planet in the system (R_p,min_) (1)	[ucd=phys.size.radius]
+#Column	Kmin	(F7.2)	[1.01/7591.01] KOI number of the smallest planet in system	[ucd=meta.id.assoc]
+#Column	Teq	(I5)	[0/14225] Equilibrium temperature of the coolest planet in the system (1)	[ucd=phys.temperature]
+#Column	Kcool	(F7.2)	[1.01/7591.01] KOI number of the coolest planet in system	[ucd=meta.id.assoc]
+#Column	Kpmag	(F5.2)	[6.9/18.8] Kepler magnitude of the KOI host star	[ucd=phot.mag;em.opt]
+#Column	Vmag	(F5.2)	[7.5/19.6]? V band magnitude of KOI host	[ucd=phot.mag;em.opt.V]
+#Column	Ksmag	(F5.2)	[4.7/16.1]? Ks band magnitude of KOI host	[ucd=phot.mag;em.IR.K]
+#Column	Tel	(a35)	Telescope code(s) (see also table1) (G1)	[ucd=meta.code;instr.tel]
+#Column	OCat	(I3)	Other Kepler catalogs	[ucd=meta.number]
+#Column	A12	(I3)	Number of data in Adams et al. 2012 (Cat. J/AJ/144/42)	[ucd=meta.number]
+#Column	H11	(I3)	Number of data in Howell et al. 2011 (Cat. J/AJ/142/19)	[ucd=meta.number]
+#Column	B16	(I3)	Number of data in Baranec et al. 2016 (Cat. J/AJ/152/18)	[ucd=meta.number]
+#Column	LB12	(I3)	Number of data in Lillo-Box 2012 (Cat. J/A+A/546/A10)	[ucd=meta.number]
+#Column	LB14	(I3)	Number of data in Lillo-Box et al. 2014 (Cat. J/A+A/566/A103)	[ucd=meta.number]
+#Column	K16	(I3)	Number of data in Kraus et al. 2016 (Cat. J/AJ/152/8)	[ucd=meta.number]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Position of the host star from SIMBAD database (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Position of the host star from SIMBAD database (declination part)	[ucd=pos.eq.dec;meta.main]
+recno	KOI	KIC	Nc	Nobs	corr	Ncp	Npc	Nfp	Rp	Kmin	Teq	Kcool	Kpmag	Vmag	Ksmag	Tel	OCat	A12	H11	B16	LB12	LB14	K16	Simbad	_RA	_DE
+ 	 	 	 	 	 	 	 	 	Rgeo	 	K	 	mag	mag	mag	 	 	 	 	 	 	 	 	 	deg	deg
+--------	----	--------	---	---	----	-	-	-	--------	-------	-----	-------	-----	-----	-----	-----------------------------------	---	---	---	---	---	---	---	------	---------	---------
+     608	 850	 6291653	  0	  1	    	1	0	0	     8.5	 850.01	  713	 850.01	15.31	15.65	13.49	Pal1.5                             	  4	  0	  0	  0	  0	  0	  0	Simbad	293.87811	+41.66177
+
+#Table	J_AJ_153_71_table3:
+#Name: J/AJ/153/71/table3
+#Title: Summary of high-resolution imaging observations of KOI host stars
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	KOI	(I4)	[1/7591] Kepler Object of Interest number of the star	[ucd=meta.id;meta.main]
+#Column	KIC	(I8)	[757450/12885212] Kepler Input Catalog identifier the star	[ucd=meta.id]
+#Column	Nc	(I3)	Number of companions around the primary star (table8)	[ucd=meta.number]
+#Column	corr	(A4)	Indicates planet correction factors (tables 9 and 10)	[ucd=meta.ref.url]
+#Column	Tel	(A6)	Telescope where the images were taken (either CAHA, DCT, Gem, HST, Keck, LBT, Lick, MMT, Pal1.5, Pal5, or WIYN) (G1)	[ucd=meta.id;instr.tel]
+#Column	Inst	(a8)	Instrument used (ARIES, AstraLux, DSSI, IRCAL, LMIRCam, NIRC2, NIRI, PHARO, Robo-AO, or WFC3) (G2)	[ucd=instr.setup]
+#Column	Flt	(a8)	Filter/band of the observation (447nm, 562nm, 692nm, 880nm, Br-gamma, F555W, F775W, H, J, K', Kcont, Ks, L', LP600, i', r', or z')	[ucd=obs.param;obs]
+#Column	PSF	(F5.2)	[0/1]? Typical width of the stellar Point Spread Function (PSF)	[ucd=instr.det.psf]
+#Column	Dmag	(F5.2)	[0/9.01]? Typical sensitivity in magnitudes (usually 5{sigma}) at a certain separation from the primary star ({Delta}m) (1)	[ucd=phot.mag;arith.diff]
+#Column	Sep	(F5.2)	[0.03/1]? Separation from primary star for magnitude sensitivity Dmag (d_{Delta}m_)	[ucd=pos.angDistance]
+#Column	Date	(A10)	Observation date	[ucd=time.epoch;obs]
+recno	KOI	KIC	Nc	corr	Tel	Inst	Flt	PSF	Dmag	Sep	Date
+ 	 	 	 	 	 	 	 	arcsec	mag	arcsec	"Y:M:D"
+--------	----	--------	---	----	------	--------	--------	-----	-----	-----	----------
+    2386	 850	 6291653	  0	    	Pal1.5	Robo-AO 	LP600   	 0.15	     	     	2014-08-26
+
+#Table	J_AJ_153_71_table8:
+#Name: J/AJ/153/71/table8
+#Title: Relative photometry ({Delta}m), separations and position angles for companions to KOI host stars
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	KOI	(I4)	[1/7606] Kepler Object of Interest (KOI) number of the host star	[ucd=meta.id;meta.main]
+#Column	m_KOI	(A1)	[BCDEFGH] The identifier we assigned to each companion star ("B" for the first companion, "C" for the second companion, etc.) (1)	[ucd=meta.code.multip]
+#Column	Nobs	(I3)	Number of observations (table3)	[ucd=meta.number]
+#Column	Img	(I3)	Indicates imaging summary (table2)	[ucd=meta.number]
+#Column	corr	(A4)	planet radius correction factors (tables 9 and 10)	[ucd=meta.ref.url]
+#Column	KIC1	(I8)	[1161345/12785320] Kepler Input Catalog (KIC) identifier of the primary star (KICID_prim_) (2)	[ucd=meta.id]
+#Column	KIC2	(I8)	[1161345/12785320] Kepler Input Catalog (KIC) identifier of the companion ("secondary") star (KICID_sec_) (2)	[ucd=meta.id]
+#Column	f_KIC2	(A5)	Flag for blended KIC2 (blend) (3)	[ucd=meta.code]
+#Column	Sep	(F6.3)	[0.016/4] Separation of the companion relative to the primary (d)	[ucd=pos.angDistance]
+#Column	e_Sep	(F6.3)	[0.05/0.45] Uncertainty in Sep	[ucd=stat.error]
+#Column	PA	(F5.1)	Position angle (from North through East) of the companion relative to the primary	[ucd=pos.posAng]
+#Column	e_PA	(F4.1)	[1/7.1] Uncertainty in PA	[ucd=stat.error]
+#Column	DUmag	(F6.3)	[-1.9/4.4]? Magnitude difference in U-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DUmag	(F6.3)	[0.02/0.17]? Uncertainty in DUmag	[ucd=stat.error;phot.mag]
+#Column	DBmag	(F6.3)	[-1.6/6.6]? Magnitude difference in B-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DBmag	(F6.3)	[0.025/0.18]? Uncertainty in DBmag	[ucd=stat.error;phot.mag]
+#Column	DVmag	(F6.3)	[-1.32/6.3]? Magnitude difference in V-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DVmag	(F6.3)	[0.018/0.15]? Uncertainty in DVmag	[ucd=stat.error;phot.mag]
+#Column	DF555W	(F6.3)	[0.16/11.61]? Magnitude difference in F555W band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DF555W	(F6.3)	[0.023/1.1]? Uncertainty in DF555W	[ucd=stat.error]
+#Column	DF775W	(F6.3)	[0.16/10]? Magnitude difference in F775W band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DF775W	(F6.3)	[0.016/0.175]? Uncertainty in DF775W	[ucd=stat.error]
+#Column	Dimag	(F6.3)	[0.01/9.3]? Magnitude difference i'-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_Dimag	(F6.3)	[0.01/1.6]? Uncertainty in Dimag	[ucd=stat.error;phot.mag]
+#Column	Dzmag	(F6.3)	[0.084/5.71]? Magnitude difference in z'-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_Dzmag	(F6.3)	[0.01/0.35]? Uncertainty in Dzmag	[ucd=stat.error;phot.mag]
+#Column	DLP600	(F6.3)	[-0.36/7.22]? Magnitude difference in LP600 band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DLP600	(F6.3)	[0.02/0.66]? Uncertainty in DLP600	[ucd=stat.error]
+#Column	D562nm	(F6.3)	[0/4.24]? Magnitude difference in 562nm band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_D562nm	(F6.3)	[0.15/0.39]? Uncertainty in D562nm	[ucd=stat.error]
+#Column	D692nm	(F6.3)	[0.12/6.7]? Magnitude difference in 692nm band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_D692nm	(F6.3)	[0.15/0.28]? Uncertainty in D692nm	[ucd=stat.error]
+#Column	D880nm	(F6.3)	[0.01/5.8]? Magnitude difference in 880nm band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_D880nm	(F6.3)	[0.15/0.84]? Uncertainty in D880nm	[ucd=stat.error]
+#Column	DJmag	(F6.3)	[-2.51/9.29]? Magnitude difference in J-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DJmag	(F6.3)	[0.01/0.97]? Uncertainty in DJmag	[ucd=stat.error;phot.mag]
+#Column	DHmag	(F6.3)	[-2.1/7.39]? Magnitude difference in H-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DHmag	(F6.3)	[0.024/0.18]? Uncertainty in DHmag	[ucd=stat.error;phot.mag]
+#Column	DKmag	(F6.3)	[-1.61/10.54]? Magnitude difference in K-band (4)	[ucd=phot.mag;arith.diff]
+#Column	e_DKmag	(F6.3)	[0.01/0.63]? Uncertainty in DKmag	[ucd=stat.error;phot.mag]
+#Table	J_AJ_153_71_companions:
+#Name: J/AJ/153/71/companions
+#Title: Planet radius correction factors assuming planets orbit the primary stars (table9), and assuming planets orbit the brightest companion stars (table10)
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Orbit	(A9)	Planets orbit the primary star (table9), or the brightest companion star (table10)	[ucd=meta.code]
+#Column	KOI	(I4)	[1/7606] Kepler Object of Interest number	[ucd=meta.id;meta.main]
+#Column	m_KOI	(A1)	[BCD] Companion identifier (B...; as defined in table8) of the star assumed to host the planets	[ucd=meta.code.multip]
+#Column	Nc	(I3)	Number of companions around the primary star (table8)	[ucd=meta.number]
+#Column	Nobs	(I3)	Number of observations (table3)	[ucd=meta.number]
+#Column	Img	(A3)	Indicates imaging summary (table2)	[ucd=meta.ref.url]
+#Column	HST	(F8.5)	[1/8.43]? Planet radius correction factor from {Delta}m measurements in F555W,F775W bands (1)	[ucd=instr.param]
+#Column	e_HST	(E9.2)	[0/2.16]? Uncertainty in HST	[ucd=stat.error]
+#Column	i'	(F8.5)	[1/7.37]? Planet Radius Correction Factor from {Delta}m measurements in i' band (1)	[ucd=instr.param]
+#Column	e_i'	(E9.2)	[0/5.1]? Uncertainty in i'	[ucd=stat.error]
+#Column	692nm	(F8.5)	[1.001/5.33]? Planet Radius Correction Factor from {Delta}m measurements in 692nm band (1)	[ucd=instr.param]
+#Column	e_692nm	(E9.2)	[0.0001/1.39]? Uncertainty in 692nm	[ucd=stat.error]
+#Column	LP600	(F8.5)	[1/5.73]? Planet Radius Correction Factor from {Delta}m measurements in LP600 band (1)	[ucd=instr.param]
+#Column	e_LP600	(E9.2)	[0/1.53]? Uncertainty in LP600	[ucd=stat.error]
+#Column	J	(F9.5)	[-46.27/10.51]? Planet Radius Correction Factor from {Delta}m measurements in J band (1)	[ucd=instr.param]
+#Column	e_J	(E9.2)	[0/20.62]? Uncertainty in J	[ucd=stat.error]
+#Column	K	(F8.5)	[1/49.26]? Planet Radius Correction Factor from {Delta}m measurements in K band (1)	[ucd=instr.param]
+#Column	e_K	(E9.2)	[0/21.94]? Uncertainty in K	[ucd=stat.error]
+#Column	JK1	(F8.5)	[1/6.6]? Planet Radius Correction Factor, J-K (dwarf) (1)	[ucd=instr.param]
+#Column	e_JK1	(E9.2)	[0/77.72]? Uncertainty in JK1	[ucd=stat.error]
+#Column	JK2	(F8.5)	[-1.06/6.85]? Planet Radius Correction Factor, J-K (giant) (1)	[ucd=instr.param]
+#Column	e_JK2	(E9.2)	[0/4.1]? Uncertainty in JK2	[ucd=stat.error]
+#Column	Avg	(F7.4)	[1/49.26]? Weighted average of the correction factors	[ucd=instr.param]
+#Column	e_Avg	(F7.4)	[0.0001/22]? Uncertainty in Avg	[ucd=stat.error]

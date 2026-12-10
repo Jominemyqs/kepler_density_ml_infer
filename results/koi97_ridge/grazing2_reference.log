@@ -1,0 +1,7 @@
+grazing2_delayed2800 1.2220460714887829 53.4777090619689
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_expanded.py:45: RuntimeWarning: invalid value encountered in sqrt
+  g = (1 + k) / np.sqrt(1 - e2)
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi97_expanded.py:53: RuntimeWarning: invalid value encountered in power
+  * (1 - e2) ** 1.5
+grazing2_transport4800 1.4621 116
+grazing2_transport9600 1.016 328

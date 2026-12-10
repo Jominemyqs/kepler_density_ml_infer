@@ -1,0 +1,34 @@
+{
+  "kic": 10264660,
+  "host": 98,
+  "release_sha256": "4f6ce80cf34b0dabc05ec0cabc587e2e90760421dfbe7bd3b41b348fa3bd294e",
+  "rcf": 1.3174,
+  "rcf_sd": 0.0493,
+  "pilot": true,
+  "planets": [
+    {
+      "NEA_PERIOD": 6.790120801,
+      "NEA_T0_BKJD": 138.088199,
+      "NEA_DURATION_HR": 6.0437,
+      "NEA_ROR": 0.045139,
+      "NEA_IMPACT": 0.486,
+      "ECOSW": 0.00993,
+      "ESINW": 0.0004,
+      "ECOSW_ELO": 0.04114,
+      "ECOSW_EUP": 0.04816,
+      "ESINW_ELO": 0.04662,
+      "ESINW_EUP": 0.04973,
+      "ECC_PRIOR_PARAM": null,
+      "koi": "K00098.01",
+      "tag": "KOI-98.01",
+      "cadence": "SC",
+      "source": "Shabram2016",
+      "group": "occultation",
+      "release_width": 0.5090584947148001,
+      "window": 0.3147760416666667
+    }
+  ],
+  "protocol": "../protocol.md",
+  "joint": false,
+  "reference": "Shabram2016"
+}

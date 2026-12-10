@@ -1,0 +1,14 @@
+[
+  {
+    "file": "apogee_allvis.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III%2F286%2Fallvis&-out.all=&-out.max=500&APOGEE=2M19353074%2B4139423&-out=%2A%2A",
+    "retrieved": "2026-12-08T06:18:02.869603+00:00",
+    "sha256": "fb327ed8a689e329d7e478949c7559066307098f01c563ecdd72ae9dfeca6155"
+  },
+  {
+    "file": "berger_table3.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F171%2F23%2Ftable3&-out.all=&-out.max=500&ID=kic6291653&-out=%2A%2A",
+    "retrieved": "2026-12-08T06:18:03.091690+00:00",
+    "sha256": "e6dce855c88be016227ac4481fea689b1dbd1b353d6882afdd847038653fe6bc"
+  }
+]

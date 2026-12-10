@@ -1,0 +1,12 @@
+{
+  "legacy": {
+    "legacy": 1.0
+  },
+  "winner": {
+    "side_G": 1.0
+  },
+  "mixture": {
+    "side_G": 0.875,
+    "legacy": 0.125
+  }
+}

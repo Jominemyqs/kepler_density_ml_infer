@@ -35,7 +35,9 @@ def baseline(t, y, err, out):
     return min(choices, key=lambda v: v[0])[1:]
 
 
-def run():
+def run(allow_companion_gap=False, data_dir=DATA, figure_dir=OUT):
+    data_dir.mkdir(parents=True, exist_ok=True)
+    figure_dir.mkdir(parents=True, exist_ok=True)
     v = target()
     period, t0, duration = map(
         float, [v["cum_koi_period"], v["cum_koi_time0bk"], v["cum_koi_duration"]]
@@ -90,6 +92,7 @@ def run():
                     cadence_days=dt,
                 )
             )
+            before_companion = mask.copy()
             for c in companions:
                 mask &= (
                     abs(offset(t, float(c["koi_time0bk"]), float(c["koi_period"])))
@@ -123,12 +126,19 @@ def run():
                 )
                 keep = (~out | (abs(resid) < 4 * scale)) & (out | (resid < 4 * scale))
                 i, s, out = i[keep], s[keep], out[keep]
+                # Widen only a side whose adjacent valid point was removed by the companion mask.
+                limits = [half + 2 * dt, half + 2 * dt]
+                if allow_companion_gap:
+                    masked = t[before_companion & ~mask] - center
+                    for index, sign in enumerate((-1, 1)):
+                        if np.any(
+                            (sign * masked > half) & (sign * masked <= half + 2 * dt)
+                        ):
+                            limits[index] = half + 6 * dt
                 if (
                     any(
-                        len(side) < 3
-                        or np.ptp(side) < 2 * dt
-                        or min(abs(side)) > half + 2 * dt
-                        for side in [s[s < -half], s[s > half]]
+                        len(side) < 3 or np.ptp(side) < 2 * dt or min(abs(side)) > limit
+                        for side, limit in zip([s[s < -half], s[s > half]], limits)
                     )
                     or sum(abs(s) < duration / 48) < 3
                 ):
@@ -162,15 +172,15 @@ def run():
     a = np.concatenate(segments)
     cols = "bkjd phase_days quarter epoch cadence quality sap sap_err trend norm norm_err pdc_norm degree"
     np.savetxt(
-        DATA / "segments.csv.gz",
+        data_dir / "segments.csv.gz",
         a,
         delimiter=",",
         header=",".join(cols.split()),
         comments="",
         fmt="%.12g",
     )
-    write(OUT / "quarters.csv", manifest)
-    write(OUT / "events.csv", events)
+    write(figure_dir / "quarters.csv", manifest)
+    write(figure_dir / "events.csv", events)
     edges = np.linspace(-0.18, 0.18, 61)
     centers = (edges[1:] + edges[:-1]) / 2
     idx = np.searchsorted(edges, a[:, 1], side="right") - 1
@@ -200,7 +210,7 @@ def run():
         weights.append([w[k].sum() / w.sum() for k in parts])
     bins = np.array(bins)
     np.savez(
-        DATA / "folded.npz",
+        data_dir / "folded.npz",
         phase=bins[:, 0],
         flux=bins[:, 1],
         error=bins[:, 2],
@@ -239,7 +249,7 @@ def run():
     ax[1].legend()
     ax[1].set(ylabel="SAP / median baseline")
     ax[2].set(xlabel="Hours from transit center", ylabel="Normalized SAP")
-    fig.savefig(OUT / "light_curve_segments.png", dpi=150)
+    fig.savefig(figure_dir / "light_curve_segments.png", dpi=150)
     plt.close(fig)
     fig, ax = plt.subplots(3, 1, sharex=True, figsize=(9, 7), layout="constrained")
     ax[0].scatter(a[:, 1] * 24, a[:, 9], s=0.3, alpha=0.15)
@@ -254,7 +264,7 @@ def run():
     right = ax[2].twinx()
     right.plot(centers * 24, 1e6 * bins[:, 2], "k.")
     right.set_ylabel("Formal bin error (ppm)")
-    fig.savefig(OUT / "folded_coverage.png", dpi=150)
+    fig.savefig(figure_dir / "folded_coverage.png", dpi=150)
     plt.close(fig)
     print(len(manifest), len(events), len(segments), len(a))
 

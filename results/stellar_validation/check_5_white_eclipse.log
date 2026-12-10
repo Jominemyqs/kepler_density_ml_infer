@@ -1,0 +1,1 @@
+5 white_eclipse {'seed': 82391, 'draws': 'hybrid', 'max_rhat': 1.009359336257137, 'min_ess': 618.3671378894447, 'rho_ess': 1879.5853668557368, 'passed': True, 'grazing_per_chain': [0.0, 0.0, 0.0, 0.0], 'elapsed': 48.09230095939711, 'global_move': 0.7346428571428572, 'local_move': np.float64(0.1359672619047619)}

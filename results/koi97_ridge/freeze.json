@@ -1,0 +1,55 @@
+{
+  "target": "KOI-97.01",
+  "prior": "P2",
+  "guard": 0.34,
+  "certificate_days": 0.32219136647226243,
+  "certificate_resolution": [
+    80,
+    1800
+  ],
+  "features": "same three-start winner and 224 original features for every estimator",
+  "sets": {
+    "train1": [
+      2048,
+      217031
+    ],
+    "train2": [
+      2048,
+      217032
+    ],
+    "validation": [
+      192,
+      217033
+    ],
+    "blind": [
+      192,
+      217034
+    ],
+    "cases": [
+      6,
+      217035
+    ]
+  },
+  "cases": [
+    "grazing1",
+    "grazing2",
+    "near1",
+    "near2",
+    "lower1",
+    "normal1"
+  ],
+  "strata": "grazing: b>1-r; near: 0<1-b-r<0.025; lower: physical logrho<2.14 and apparent below 2.1; normal: 1-b-r>0.15",
+  "architecture": [
+    "MDN",
+    "NSF"
+  ],
+  "training_seed": 17291,
+  "modes": {
+    "base": "shape-first existing",
+    "ridge": "q2 first using logit; other local coordinates conditional on q2",
+    "joint": "ridge plus observation-only event dispersion CDF for the output transform"
+  },
+  "gate": "SW <= split reference floor + .20, and absolute median offsets for density and b <= .30 reference 68% half-width. Reference max Rhat<=1.01 min ESS>=400.",
+  "calibration": "192 unconditional independent observations per configuration. Wilson 95% intervals; not pooled across configurations.",
+  "development": "archived prior grazing case; four-stratum contact-shape/ridge and exact likelihood checks; old window evaluated only in development"
+}

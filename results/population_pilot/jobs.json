@@ -1,0 +1,147 @@
+[
+  {
+    "kic": 10264660,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 10264660,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 10264660,
+    "mode": "unit",
+    "returncode": 0
+  },
+  {
+    "kic": 10281221,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 10281221,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 11086270,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 11086270,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 12252424,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 12252424,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 3935914,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 3935914,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 5780885,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 5780885,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 5780885,
+    "mode": "unit",
+    "returncode": 0
+  },
+  {
+    "kic": 6922244,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 6922244,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 6922244,
+    "mode": "unit",
+    "returncode": 0
+  },
+  {
+    "kic": 7778437,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 7778437,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 9115800,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 9115800,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 9115800,
+    "mode": "unit",
+    "returncode": 0
+  },
+  {
+    "kic": 9141746,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 9141746,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 9410930,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 9410930,
+    "mode": "source",
+    "returncode": 0
+  },
+  {
+    "kic": 9410930,
+    "mode": "historical",
+    "returncode": 0
+  },
+  {
+    "kic": 9631995,
+    "mode": "circular",
+    "returncode": 0
+  },
+  {
+    "kic": 9631995,
+    "mode": "source",
+    "returncode": 0
+  }
+]

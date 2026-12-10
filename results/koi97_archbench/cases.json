@@ -1,0 +1,10 @@
+{
+  "real": "real",
+  "legacy": "legacy",
+  "typical": "366",
+  "high_e1": "310",
+  "high_e2": "119",
+  "low_snr": "385",
+  "high_b": "170",
+  "density_edge": "345"
+}

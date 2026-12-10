@@ -1,0 +1,14 @@
+[
+  {
+    "file": "apsis_schema.csv",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27gaiadr3.astrophysical_parameters%27",
+    "retrieved": "2026-12-08T06:33:46.985026+00:00",
+    "sha256": "e571e630f18b94ca0762684f05d8a306e0b9d54c44e30b0844a5126f236e8b06"
+  },
+  {
+    "file": "apsis.csv",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cteff_gspphot%2Clogg_gspphot%2Clogg_gspphot_lower%2Clogg_gspphot_upper%2Cradius_gspphot%2Cradius_gspphot_lower%2Cradius_gspphot_upper%2Clibname_gspphot%2Cmass_flame%2Cmass_flame_lower%2Cmass_flame_upper%2Cradius_flame%2Cradius_flame_lower%2Cradius_flame_upper%2Cflags_flame%2Clogg_gspspec%2Cflags_gspspec+FROM+gaiadr3.astrophysical_parameters+WHERE+source_id%3D2077424210192781440",
+    "retrieved": "2026-12-08T06:33:49.084011+00:00",
+    "sha256": "05554660fbd6af5e74907ff5c838b3e1e347c927ddbd6d8b9658cc024c66bbb4"
+  }
+]

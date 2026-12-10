@@ -2,6 +2,10 @@
 
 A target-conditional NPE pilot for KOI-929.01, with a host-aware reconstruction of the Sandford & Kipping sample. Start with [the archive audit](reports/data_provenance.md), [target selection](reports/target_selection.md) and [the pilot results](reports/pilot.md).
 
+The real-data validation study compares transit MCMC on six hosts with four asteroseismic measurements and two screened Gaia DR3 references. It includes held-out transit predictions, dilution constraints and sensitivity to the orbital and noise models. [Results and reproduction commands](reports/stellar_physical_validation.md) · [KOI-98.01 full-window MCMC and whole-quarter predictions](reports/koi98_full_window.md) · [KOI-98.01 correlated noise and dilution sensitivity](reports/koi98_correlated_noise.md)
+
+The final KOI-98.01 check jointly infers the formal error scale and time-correlated noise. [Noise identifiability, dilution robustness and the decision on KOI-1.01](reports/koi98_noise_identifiability.md)
+
 ## Reproduce
 
 Run from this directory with CPython 3.12, curl and the pinned packages. This snapshot ran on macOS arm64. Downloads reuse local source files. For an independent new archive snapshot, run the scripts in a new copy containing the code and empty output directories. Keep dated snapshots separate.

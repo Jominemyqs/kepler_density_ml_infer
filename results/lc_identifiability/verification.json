@@ -1,0 +1,17 @@
+{
+  "fresh_hosts": 3,
+  "scenarios": 8,
+  "verified_saved_chains": 8,
+  "passed_computation": 5,
+  "passed_joint_gates": 4,
+  "paired_synthetic_inferences": 1536,
+  "sha256": {
+    "models.csv": "fdf53b352cc99ac0109f1584eeb11037be4d9e72d425c8508f8e34f64b9b42cb",
+    "validation.csv": "5491b6696ab959490d36e856000e9912c4ac096efe71a0aafb8af60f1dd8dc7f",
+    "external.csv": "6885ef24fa91aca6e2517ab6f56a5c1339b24e33fc3f43663b9ced7efab34a68",
+    "synthetic.csv": "35eebfeb0fe0ef25dbdf53bf3749267e904576a4fd278612ce772137ffb357ef",
+    "development_events.csv": "68fc8d2c9f76b8b1ac121055ebacd15b0a98692a6e292a9d5780a2a4eff48114",
+    "fresh_events.csv": "178a85572f707215283ca8d010f775f7ea917197e86ef661a124194c7e6df4d3",
+    "protocol.md": "e2b5b3a746befdee31667365224f9e2b8f1bbda934d799986f4cacf9441a13ad"
+  }
+}

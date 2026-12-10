@@ -1,0 +1,31 @@
+{
+  "host": 7259,
+  "kic": 9944201,
+  "chain": "7259_M2_h25_warm_mixed",
+  "rhat": 1.0082271932051832,
+  "ess": 400.61404022761786,
+  "base_ok": true,
+  "formal_ppm": 316.4913796354085,
+  "supported": 369,
+  "held": 418,
+  "fit_quarters": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "held_quarters": [
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "noise_ok": false
+}

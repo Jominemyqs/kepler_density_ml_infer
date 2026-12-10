@@ -1,0 +1,34 @@
+{
+  "prior": "P2 unchanged; P1 window trials separate",
+  "training": "paired archived 2048 train/192 validation P2; no new training labels",
+  "seeds": [
+    17291,
+    52093
+  ],
+  "starts": [
+    0.52,
+    0.15,
+    0.95
+  ],
+  "branches": "best and geometrically distinct alternative (|delta b|>.03, else no alternative); score log1p(delta chi2) and six scaled differences",
+  "blind_seed": 610341,
+  "unselected": 192,
+  "cases": [
+    "normal",
+    "grazing",
+    "near",
+    "lower",
+    "upper",
+    "shallow",
+    "interior"
+  ],
+  "methods": [
+    "single",
+    "best",
+    "branches"
+  ],
+  "gate": "joint SW <= independent-chain floor + 0.20 and density and b median errors <= 0.30 matched 68% half-width; all reference Rhat<=1.01 ESS>=400; unconditional coverage Wilson 95% includes nominal",
+  "windows": "P1 geometry envelope rounded outward; common noisy raw events, fixed baseline orders",
+  "ppc": "replicate vs observed fold chi-square and event projection scatter; same posterior draws",
+  "alternative_dataset": "optional independent training realization; primary study pairs all inputs"
+}

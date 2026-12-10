@@ -1,0 +1,4 @@
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/.venv/lib/python3.12/site-packages/emcee/autocorr.py:38: RuntimeWarning: invalid value encountered in divide
+  acf /= acf[0]
+10281221 circular 1.4900824060786635 57.227484004019 False
+Matplotlib is building the font cache; this may take a moment.

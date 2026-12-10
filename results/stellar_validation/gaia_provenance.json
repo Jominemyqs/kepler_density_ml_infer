@@ -1,0 +1,10 @@
+{
+  "2": {
+    "url": "https://arxiv.org/src/2301.11338v1/anc/GKTHCatalog_Table2.csv",
+    "sha256": "6b9481dadd146ea022811da96bbc9761def052a07a8fcd7e0fc67480d0928a87"
+  },
+  "4": {
+    "url": "https://arxiv.org/src/2301.11338v1/anc/GKTHCatalog_Table4.csv",
+    "sha256": "e9b3aad37878554d4ec874a5e8ee8714f396d565bdbe6d155905011c3815560c"
+  }
+}

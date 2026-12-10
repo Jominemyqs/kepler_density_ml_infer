@@ -1,0 +1,10 @@
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_gp_ridge.py:77: RuntimeWarning: invalid value encountered in add
+  take=np.log(rng.random(4))<s-score+ratio
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi98_gp_ridge.py:77: RuntimeWarning: invalid value encountered in add
+  take=np.log(rng.random(4))<s-score+ratio
+98_all_N1_image 301800 1.0234 231
+98_all_N2_image 301800 1.0291 198
+98_all_N1_image 303600 1.0129 437
+98_all_N2_image 303600 1.0175 386
+98_all_N1_image 307200 1.0093 836
+98_all_N2_image 307200 1.0059 1011

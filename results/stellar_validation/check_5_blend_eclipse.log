@@ -1,0 +1,1 @@
+5 blend_eclipse {'seed': 82363, 'draws': 'hybrid', 'max_rhat': 1.005777654864396, 'min_ess': 615.9041415626978, 'rho_ess': 1430.0342275960122, 'passed': True, 'grazing_per_chain': [0.0, 0.0, 0.0, 0.0], 'elapsed': 33.07155583286658, 'global_move': 0.7278571428571429, 'local_move': np.float64(0.13206845238095238)}

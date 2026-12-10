@@ -1,0 +1,10 @@
+/Users/qiushiyu/Documents/Brown/Research/kepler-density/.venv/lib/python3.12/site-packages/emcee/autocorr.py:38: RuntimeWarning: invalid value encountered in divide
+  acf /= acf[0]
+Traceback (most recent call last):
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi1_fit.py", line 138, in <module>
+    for label in cli.parse_args().scenarios:run(label)
+                                            ^^^^^^^^^^
+  File "/Users/qiushiyu/Documents/Brown/Research/kepler-density/kepler_density_ml_infer/scripts/koi1_fit.py", line 131, in run
+    print(label,step,[(round(info[k]['max_rhat'],4),round(info[k]['min_ess'])) for k in ('train','all')],flush=True)
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: cannot convert float NaN to integer

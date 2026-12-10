@@ -1,0 +1,16 @@
+{
+  "n": 96,
+  "seed": 1602,
+  "seconds": 7.335264292079955,
+  "template": [
+    2.55,
+    0.5,
+    0.085,
+    0.36,
+    0.32,
+    0.0
+  ],
+  "replayed": false,
+  "donor_quarter": 6,
+  "donor_windows": 3815
+}

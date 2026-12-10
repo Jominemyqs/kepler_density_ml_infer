@@ -1,0 +1,8 @@
+98_all_N1_image 201800 1.2113 66
+98_all_N2_image 201800 1.0351 194
+98_all_N1_image 203600 1.0857 103
+98_all_N2_image 203600 1.014 377
+98_all_N1_image 207200 1.0213 225
+98_all_N2_image 207200 1.0044 994
+98_all_N1_image 212000 1.0124 474
+xargs: env: terminated with signal 15; aborting

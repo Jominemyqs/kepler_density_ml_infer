@@ -1,0 +1,26 @@
+{
+  "seismic": [
+    1,
+    5,
+    97,
+    98
+  ],
+  "gaia_extension": [
+    22,
+    127
+  ],
+  "models": [
+    "white_fixed",
+    "white_free",
+    "white_eclipse",
+    "event_eclipse"
+  ],
+  "special": {
+    "98": "also propagate delta Kp N(.44,.10) under event covariance",
+    "1": "also vary contaminating total-light fraction N(.0258,.0008)",
+    "5": "also show transparent 25% third light scenario"
+  },
+  "baseline": "event_eclipse; score every qualified model separately; no external density in fit or selection",
+  "gate": "four exact MH chains; max split rank/folded Rhat <=1.01 min integrated ESS >=400; PPC separate",
+  "provenance": "47ed32175a2997e74de0e0f096caa07ae22b18f2a8cd5b080828daf016943c3c"
+}

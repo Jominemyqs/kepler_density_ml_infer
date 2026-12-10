@@ -1,0 +1,1 @@
+5 event_eclipse {'seed': 86192, 'draws': 'hybrid5200', 'max_rhat': 1.0120128702704383, 'min_ess': 954.5247543175071, 'rho_ess': 3572.5533921248475, 'passed': False, 'grazing_per_chain': [0.0, 0.0, 0.0, 0.0], 'elapsed': 168.83837033296004, 'global_move': 0.6912019230769231, 'local_move': np.float64(0.1282411858974359)}

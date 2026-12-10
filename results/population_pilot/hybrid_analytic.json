@@ -1,0 +1,17 @@
+{
+  "method": "analytic",
+  "generator": "intensity + triangular + global/local Student t",
+  "seed": 780341,
+  "setup_s": 0.22604000009596348,
+  "total_online_s": 206.53636983316392,
+  "steps": 6000,
+  "accept": 0.10179166666666667,
+  "min_ess": 150.6691297732989,
+  "max_rhat": 1.0640496265913773,
+  "passed": false,
+  "rho": [
+    217.03680786549077,
+    240.57001194931232,
+    269.41915565674054
+  ]
+}

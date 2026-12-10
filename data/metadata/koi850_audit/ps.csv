@@ -1,0 +1,11 @@
+pl_name,hostname,pl_refname,pl_orbper,pl_orbeccen,pl_orbeccenerr1,pl_orbeccenerr2,pl_rvamp,pl_rvamperr1,pl_bmassj,pl_bmassprov,rv_flag,st_radv,st_radverr1
+"Kepler-702 b","Kepler-702","<a refstr=HOLCZER_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJS..225....9H/abstract target=ref>Holczer et al. 2016</a>",10.52629331000,,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=Q1_Q12_KOI_TABLE href=https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html target=ref>Q1-Q12 KOI Table</a>",10.52629406300,0.000000,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=Q1_Q16_KOI_TABLE href=https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html target=ref>Q1-Q16 KOI Table</a>",10.52629406300,0.000000,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=Q1_Q17_DR24_KOI_TABLE href=https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html target=ref>Q1-Q17 DR24 KOI Table</a>",10.52629406300,0.000000,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=BERGER_ET_AL__2018 href=https://ui.adsabs.harvard.edu/abs/2018ApJ...866...99B/abstract target=ref>Berger et al. 2018</a>",,,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=Q1_Q8_KOI_TABLE href=https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html target=ref>Q1-Q8 KOI Table</a>",10.52629370000,0.000000,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=GAJDO_SCARON__ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019RAA....19...41G/abstract target=ref>Gajdo&scaron; et al. 2019</a>",10.52629443300,,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=Q1_Q17_DR25_SUPPLEMENTAL_KOI_TABLE href=https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html target=ref>Q1-Q17 DR25 Supplemental KOI Table</a>",10.52629457700,,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=MORTON_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJ...822...86M/abstract target=ref>Morton et al. 2016</a>",10.52629406300,,,,,,,,0,,
+"Kepler-702 b","Kepler-702","<a refstr=Q1_Q17_DR25_KOI_TABLE href=https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html target=ref>Q1-Q17 DR25 KOI Table</a>",10.52629457700,0.000000,,,,,,,0,,

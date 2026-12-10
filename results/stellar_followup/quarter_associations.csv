@@ -1,0 +1,11 @@
+variable,within_roll,spearman
+crowdsap,False,0.7986803512852122
+crowdsap,True,0.06600664060208367
+flfrcsap,False,-0.47524781233500235
+flfrcsap,True,-0.7436748174501425
+points_med,False,0.16593285841729208
+points_med,True,0.6754679554946562
+poly_order_mean,False,-0.4972500258690302
+poly_order_mean,True,-0.026402656240833464
+quarter,False,0.1164835164835165
+quarter,True,0.21215793412217465

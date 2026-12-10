@@ -1,0 +1,7 @@
+{
+  "initial_invalid": 75,
+  "cases": 15,
+  "draws": 98304,
+  "issue": "apparent density rounded to feasible endpoint; coincident k bounds have limiting quantile equal to that endpoint",
+  "action": "evaluate the limiting quantile; retain and count endpoint-concentrated neural draws"
+}

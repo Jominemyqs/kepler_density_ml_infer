@@ -1,0 +1,57 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-06T04:13:10 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-06T04:13:10	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJ/785/126/table3&Name=TrES-2&-out.all&-out.max=1000	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_17850126
+#Name: J/ApJ/785/126
+#Title: HIRES radial velocity measurements (Knutson+, 2014)
+#INFO	ivoid=ivo://cds.vizier/j/apj/785/126	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/785/126	    IVOID of underlying data collection
+#INFO	creator=Knutson H.A.	    First author or institution
+#INFO	cites=bibcode:2014ApJ...785..126K	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/785/126	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.17850126	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-09-04	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_785_126_table3:
+#Name: J/ApJ/785/126/table3
+#Title: HIRES Radial Velocity Measurements
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	BJD	(F15.7)	Barycentric Julian Date; TDB	[ucd=time.epoch]
+#Column	RV	(F9.3)	Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(F6.3)	Error in RV	[ucd=stat.error]
+#Column	Name	(A8)	Star name	[ucd=meta.id;meta.main]
+recno	BJD	RV	e_RV	Name
+ 	d	m/s	m/s	
+--------	---------------	---------	------	--------
+     817	2454217.1100396	  143.631	 1.077	TRES-2
+     818	2454371.9002491	  254.232	 3.116	TRES-2
+     819	2454372.9311291	    2.779	 2.795	TRES-2
+     820	2454546.1409771	  -64.939	 2.520	TRES-2
+     821	2454547.1466841	  229.407	 2.473	TRES-2
+     822	2454983.9846636	   17.241	 2.584	TRES-2
+     823	2454985.0348526	  254.320	 2.625	TRES-2
+     824	2454987.0048106	  251.586	 3.169	TRES-2
+     825	2454988.0036896	   50.059	 2.920	TRES-2
+     826	2455016.0494816	    9.550	 2.803	TRES-2
+     827	2455048.9169997	  277.022	 3.922	TRES-2
+     828	2455843.7888365	   38.251	 2.947	TRES-2
+     829	2456020.0515737	  292.009	 2.401	TRES-2
+     830	2456176.8727078	  -69.866	 4.462	TRES-2
+     831	2456179.8568339	   62.727	 2.992	TRES-2
+     832	2456202.7376210	  297.066	 3.104	TRES-2
+     833	2456207.7324690	  291.424	 2.962	TRES-2
+     834	2456208.7271840	  -39.943	 2.956	TRES-2
+

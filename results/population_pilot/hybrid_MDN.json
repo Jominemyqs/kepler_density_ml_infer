@@ -1,0 +1,17 @@
+{
+  "method": "MDN",
+  "generator": "intensity + triangular + global/local Student t",
+  "seed": 780341,
+  "setup_s": 0.392451792024076,
+  "total_online_s": 150.7465034998022,
+  "steps": 6000,
+  "accept": 0.22745833333333335,
+  "min_ess": 1223.3880427841873,
+  "max_rhat": 1.0111431350040556,
+  "passed": false,
+  "rho": [
+    209.11966019423863,
+    233.77917534424324,
+    266.2514800799486
+  ]
+}

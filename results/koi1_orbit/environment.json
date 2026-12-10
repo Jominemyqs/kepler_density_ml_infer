@@ -1,0 +1,19 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "libraries": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "emcee": "3.1.6",
+    "batman-package": "2.5.3",
+    "pandas": "2.3.3",
+    "astropy": "8.0.3",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "evidence.csv": "669cea6eb67d8d4da363f97801efa1729982d8f0fb6c5fe8d91ca14bf49ec5eb",
+    "hires.tsv": "d1a22765e438ce3056a78348aee714c911d8ab272fa296430a7dcb0e2cccd5f5",
+    "sophie.csv": "3fffbbc9804a67ab51c9e19604568558e0695a168645dee74fd363907a6e1e62"
+  }
+}

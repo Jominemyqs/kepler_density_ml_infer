@@ -1,0 +1,23 @@
+\KOI = 850
+\RA = 293.87812 (decimal degrees)
+\Dec = 41.661769 (decimal degrees)
+\Kepmag = 15.305
+\Search Radius (arcsec) = 30.0000
+\ RA and Dec = position of UBV source in Decimal degrees and sexigesimal (Everett, Howell, & Kinemuchi 2012)
+\ Dist and PA = distance (arcsec) and position angle (deg. EofN) of UBV source from KOI
+\ Umag and Uerr = Umag and error of UBV source
+\ Bmag and Berr = Umag and error of UBV source
+\ Vmag and Verr = Umag and error of UBV source
+\ VKepmag = Kepmag derived from Vmag-Kepmag vs. Bmag-Vmag N=3 polynomial or, if no Bmag available, Vmag - Kepmag = 0.259
+\ d_Kepmag = number of Kepler magnitudes fainter (or brighter) of UBV source than KOI as derived from Vmag (Kepmag_Vmag - Kepmag_KOI)
+\ KIC = KepID possibly associated with UBV source - first Source is almost certainly the UBV detection of the KOI (1.0 arcsec radial search)
+\ KIC_Kepmag = Kepler magnitude of possible KIC match as reported in KIC
+\ KIC_dKepmag = number of Kepler magnitudes fainter (or brighter) of KIC object than KOI (Kepmag_KIC - Kepmag_KOI)
+\ KIC_Dist = distance of UBV source from possible KIC match
+ 
+\Number of UBV Sources = 4
+|   RA    |    Dec    | RA (sexig) |  Dec(sexig) | Dist |  P.A. |  Umag | Uerr |  Bmag | Berr |  Vmag | Verr | VKepmag | d_Kepmag |  KIC   |KIC_Kepmag|KIC_dKepmag|KIC_Dist|
+ 293.87811   41.661844  19:35:30.74  41:39:42.63   0.271  -8.547  17.091  0.028  16.477  0.026  15.646  0.021   15.31      0.01     6291653    15.30      0.00      0.272
+ 293.87868   41.667289  19:35:30.88  41:40:02.24   19.92  4.2956  14.183  0.022  14.250  0.024  13.781  0.021   13.64     -1.67     6291654    13.60     -1.70      0.388
+ 293.88398   41.665254  19:35:32.15  41:39:54.91   20.13  51.455     -      -    20.191  0.115  19.498  0.059   19.25      3.94     6291668    19.03      3.73      0.451
+ 293.87975   41.667243  19:35:31.14  41:40:02.07   20.18  12.504  16.284  0.034  16.266  0.029  15.783  0.028   15.64      0.34        -         -         -          -  
